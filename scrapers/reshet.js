@@ -5,6 +5,7 @@ const {
   CHANNELS,
   fetchYesSchedule,
   fetchEpgshareChannel,
+  mergeWithNowBridge,
   buildProgrammes,
   safeWriteChannelXml,
   inspectCoverage,
@@ -30,26 +31,31 @@ const RESHET_OVERRIDES = {
 
 async function buildGuide() {
   const ch = CHANNELS.reshet;
-  let rawItems = [];
+  let yesItems = [];
   let source = 'yes';
 
   try {
-    rawItems = await fetchYesSchedule(ch.yesId, 7);
+    yesItems = await fetchYesSchedule(ch.yesId, 7);
   } catch (err) {
     console.warn(`[Reshet 13] Primary source error (${err.message}); trying fallback...`);
   }
 
-  const cov = inspectCoverage(rawItems);
-  if (cov.count === 0 || !cov.hasNow || cov.hoursAhead < 12) {
+  let rawItems = yesItems;
+  const cov = inspectCoverage(yesItems);
+  if (cov.count === 0) {
     try {
-      const fbItems = await fetchEpgshareChannel(ch.epgshareId);
-      const fbCov = inspectCoverage(fbItems);
-      if (fbCov.count > cov.count || (!cov.hasNow && fbCov.hasNow)) {
-        rawItems = fbItems;
-        source = 'epgshare01';
-      }
+      rawItems = await fetchEpgshareChannel(ch.epgshareId);
+      source = 'epgshare01';
     } catch (fbErr) {
       console.warn(`[Reshet 13] Fallback error (${fbErr.message})`);
+    }
+  } else if (!cov.hasNow || cov.hoursAhead < 12) {
+    try {
+      const fbItems = await fetchEpgshareChannel(ch.epgshareId);
+      rawItems = mergeWithNowBridge(yesItems, fbItems);
+      source = 'yes+epgshare01';
+    } catch (fbErr) {
+      console.warn(`[Reshet 13] Midnight bridge fallback error (${fbErr.message})`);
     }
   }
 

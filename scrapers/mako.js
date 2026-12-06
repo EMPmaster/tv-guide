@@ -6,6 +6,8 @@ const {
   fetchWithRetry,
   fetchYesSchedule,
   fetchEpgshareChannel,
+  mergeWithNowBridge,
+  formatPosterUrl,
   buildProgrammes,
   safeWriteChannelXml,
   inspectCoverage,
@@ -84,26 +86,34 @@ async function fetchMakoItems() {
     .filter(Boolean);
 }
 
-function enrichMissingIconsFromYes(items, yesItems) {
+function enrichIconsFromYes(items, yesItems) {
   if (!yesItems || yesItems.length === 0) return items;
 
-  const byStart = new Map();
+  const yesEntries = [];
   const byTitle = new Map();
   for (const y of yesItems) {
     if (!y.iconUrl) continue;
-    byStart.set(y.startMs, y.iconUrl);
-    const key = normalizeTitleForMatch(y.rawTitle);
-    if (key && !byTitle.has(key)) {
-      byTitle.set(key, y.iconUrl);
+    const posterUrl = formatPosterUrl(y.iconUrl);
+    const titleKey = normalizeTitleForMatch(y.rawTitle);
+    yesEntries.push({ startMs: y.startMs, titleKey, posterUrl });
+    if (titleKey && !byTitle.has(titleKey)) {
+      byTitle.set(titleKey, posterUrl);
     }
   }
 
   return items.map((it) => {
-    if (it.iconUrl) return it;
-    const exactTimeIcon = byStart.get(it.startMs);
-    if (exactTimeIcon) return { ...it, iconUrl: exactTimeIcon };
-    const titleIcon = byTitle.get(normalizeTitleForMatch(it.rawTitle));
-    if (titleIcon) return { ...it, iconUrl: titleIcon };
+    const mTitle = normalizeTitleForMatch(it.rawTitle);
+    const titleWithin20m = yesEntries.find(
+      (y) => y.titleKey && y.titleKey === mTitle && Math.abs(y.startMs - it.startMs) <= 20 * 60000
+    );
+    if (titleWithin20m) return { ...it, iconUrl: titleWithin20m.posterUrl };
+
+    const timeWithin5m = yesEntries.find((y) => Math.abs(y.startMs - it.startMs) <= 5 * 60000);
+    if (timeWithin5m) return { ...it, iconUrl: timeWithin5m.posterUrl };
+
+    const exactTitleIcon = mTitle ? byTitle.get(mTitle) : '';
+    if (exactTitleIcon) return { ...it, iconUrl: exactTitleIcon };
+
     return it;
   });
 }
@@ -112,7 +122,7 @@ async function buildGuide() {
   const ch = CHANNELS.mako;
   let rawItems = [];
   let source = 'mako';
-  let yesItems = null;
+  let yesItems = [];
 
   try {
     rawItems = await fetchMakoItems();
@@ -120,29 +130,39 @@ async function buildGuide() {
     console.warn(`[Keshet 12] Mako API error (${err.message}); trying secondary source...`);
   }
 
-  const cov = inspectCoverage(rawItems);
-  const missingIcons = rawItems.some((it) => !it.iconUrl);
-
-  if (cov.count === 0 || !cov.hasNow || cov.hoursAhead < 12 || missingIcons) {
-    try {
-      yesItems = await fetchYesSchedule(ch.yesId, 7);
-    } catch (yesErr) {
-      console.warn(`[Keshet 12] Secondary source error (${yesErr.message})`);
-    }
+  try {
+    yesItems = await fetchYesSchedule(ch.yesId, 7);
+  } catch (yesErr) {
+    console.warn(`[Keshet 12] Secondary source error (${yesErr.message})`);
   }
 
+  const cov = inspectCoverage(rawItems);
+  const yesCov = inspectCoverage(yesItems);
+
   if (cov.count > 0 && cov.hasNow && cov.hoursAhead >= 12) {
-    if (missingIcons && yesItems) {
-      rawItems = enrichMissingIconsFromYes(rawItems, yesItems);
+    if (yesItems.length > 0) {
+      rawItems = enrichIconsFromYes(rawItems, yesItems);
+      source = 'mako+posters';
     }
-  } else if (yesItems && inspectCoverage(yesItems).count > cov.count) {
-    rawItems = yesItems;
-    source = 'yes';
+  } else if (yesCov.count > 0) {
+    if (yesCov.hasNow && yesCov.hoursAhead >= 12) {
+      rawItems = yesItems;
+      source = 'yes';
+    } else {
+      try {
+        const fbItems = await fetchEpgshareChannel(ch.epgshareId);
+        rawItems = mergeWithNowBridge(yesItems, fbItems);
+        source = 'yes+epgshare01';
+      } catch (fbErr) {
+        rawItems = yesItems;
+        source = 'yes';
+      }
+    }
   } else {
     try {
       const fbItems = await fetchEpgshareChannel(ch.epgshareId);
       const fbCov = inspectCoverage(fbItems);
-      if (fbCov.count > inspectCoverage(rawItems).count || !inspectCoverage(rawItems).hasNow) {
+      if (fbCov.count > cov.count || !cov.hasNow) {
         rawItems = fbItems;
         source = 'epgshare01';
       }
