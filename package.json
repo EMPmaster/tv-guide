@@ -1,7 +1,15 @@
 {
   "name": "tv-guide",
-  "version": "1.0.0",
-  "dependencies": {
-    "sharp": "^0.33.2"
+  "version": "2.0.0",
+  "description": "Automated Israeli XMLTV Electronic Program Guide (Kan 11, Keshet 12, Reshet 13)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape:kan": "node scrapers/kan.js",
+    "scrape:mako": "node scrapers/mako.js",
+    "scrape:reshet": "node scrapers/reshet.js",
+    "merge": "node merge.js",
+    "build": "node scrapers/kan.js && node scrapers/mako.js && node scrapers/reshet.js && node merge.js"
   }
 }

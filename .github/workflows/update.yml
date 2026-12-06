@@ -2,8 +2,11 @@ name: Update EPG
 
 on:
   schedule:
-    - cron: '0 */12 * * *' # Runs every 12 hours
+    - cron: '15 */6 * * *' # Every 6 hours
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -18,23 +21,38 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install Dependencies
-        run: npm install
-
-      - name: Run Modular Scrapers
+      - name: Run Scrapers
         run: |
-          node scrapers/mako.js
-          node scrapers/cnbc.js
-          node scrapers/kan.js
+          node scrapers/kan.js || echo "::warning::Kan 11 scraper failed, keeping cached XML"
+          node scrapers/mako.js || echo "::warning::Keshet 12 scraper failed, keeping cached XML"
+          node scrapers/reshet.js || echo "::warning::Reshet 13 scraper failed, keeping cached XML"
 
       - name: Merge XML Files
+        run: node merge.js
+
+      - name: Validate Merged XMLTV
         run: |
-          node merge.js
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse('merged_guide.xml').getroot()
+          tags = [c.tag for c in root]
+          ch_idx = [i for i, t in enumerate(tags) if t == 'channel']
+          pr_idx = [i for i, t in enumerate(tags) if t == 'programme']
+          assert len(ch_idx) == 3, f"expected 3 channels, got {len(ch_idx)}"
+          assert len(pr_idx) > 0, "no programmes in merged_guide.xml"
+          assert min(pr_idx) > max(ch_idx), "DTD order violated: channel after programme"
+          print(f"Validated merged_guide.xml: {len(ch_idx)} channels, {len(pr_idx)} programmes")
+          PY
 
       - name: Commit and Push
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add xml/*.xml images/ merged_guide.xml
-          git commit -m "🤖 Auto-Update: Merged EPGs & Images" || true
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add xml/*.xml merged_guide.xml
+          if git diff --cached --quiet; then
+            echo "No EPG changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto-update Israeli XMLTV EPG"
+          git pull --rebase origin main
           git push

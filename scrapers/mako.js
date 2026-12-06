@@ -1,108 +1,166 @@
-const fs = require('fs');
+'use strict';
+
 const path = require('path');
+const {
+  CHANNELS,
+  fetchWithRetry,
+  fetchYesSchedule,
+  fetchEpgshareChannel,
+  buildProgrammes,
+  safeWriteChannelXml,
+  inspectCoverage,
+  isoDateUtc,
+  normalizeTitleForMatch,
+} = require('../lib/xmltv');
 
 const MAKO_API_URL = 'https://www.mako.co.il/AjaxPage?jspName=EPGResponse.jsp';
+const OUTPUT_FILE = path.join(__dirname, '../xml/mako.xml');
 
-// Automatically create the /xml/ folder if it doesn't exist
-const XML_DIR = path.join(__dirname, '../xml');
-if (!fs.existsSync(XML_DIR)){
-    fs.mkdirSync(XML_DIR, { recursive: true });
-}
-const OUTPUT_FILE = path.join(XML_DIR, 'mako.xml'); 
-
-const keshetDatabase = {
-  "המירוץ למיליון": { type: "Series" },
-  "ארץ נהדרת": { type: "Series" },
-  "מאסטר שף": { type: "Series" },
-  "הכוכב הבא": { type: "Series" },
-  "סברי מרנן": { type: "Series" },
-  "עובדה": { type: "News" }
+const KESHET_OVERRIDES = {
+  'המירוץ למיליון': 'Series',
+  'ארץ נהדרת': 'Series',
+  'מאסטר שף': 'Series',
+  'הכוכב הבא': 'Series',
+  'סברי מרנן': 'Series',
+  'חתונה ממבט ראשון': 'Series',
+  עובדה: 'News',
+  'אברי ושרקי': 'News',
+  'אופירה ולוינסון': 'News',
 };
-const newsKeywords = ['חדשות', 'מבזק', 'מהדורה', 'שש עם', 'חמש עם', 'הבוקר', 'תוכנית חיסכון', 'פגוש את העיתונות', 'אולפן שישי', 'דוח מצב', 'שבע עם'];
 
-function getXMLTVTime(epochMs) {
-  const d = new Date(epochMs);
-  const pad = (n) => String(n).padStart(2, '0');
-  return `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}${pad(d.getUTCSeconds())} +0000`;
+function parseMakoAirDate(item, startMs) {
+  if (typeof item.StartTime === 'string') {
+    const m = item.StartTime.match(/^(\d{2})\/(\d{2})\/(\d{4})/);
+    if (m) return `${m[3]}-${m[2]}-${m[1]}`;
+  }
+  return isoDateUtc(startMs);
+}
+
+function isUsableUrl(url) {
+  return typeof url === 'string' && url.startsWith('https://') && !/placeholder/i.test(url);
+}
+
+async function fetchMakoItems() {
+  const res = await fetchWithRetry(MAKO_API_URL, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0.0.0 Safari/537.36',
+      Accept: 'application/json',
+      Referer: 'https://www.mako.co.il/',
+    },
+  });
+  const json = await res.json();
+  const rawList = json?.programs;
+  if (!Array.isArray(rawList)) {
+    throw new Error('Invalid Mako EPG JSON format');
+  }
+
+  return rawList
+    .map((item) => {
+      const startMs = Number(item.StartTimeUTC);
+      const durationMs = Number(item.DurationMs);
+      const endMs = startMs + durationMs;
+      if (!Number.isFinite(startMs) || !Number.isFinite(endMs) || endMs <= startMs) return null;
+
+      let iconUrl = '';
+      if (isUsableUrl(item.Picture)) {
+        iconUrl = item.Picture.trim();
+      } else if (isUsableUrl(item.MobilePicture)) {
+        iconUrl = item.MobilePicture.trim();
+      } else if (isUsableUrl(item.newsLogo)) {
+        iconUrl = item.newsLogo.trim();
+      }
+
+      return {
+        startMs,
+        endMs,
+        rawTitle: item.ProgramName || 'Unknown',
+        rawDesc: item.EventDescription || '',
+        iconUrl,
+        airDate: parseMakoAirDate(item, startMs),
+        isRerun: Boolean(item.RerunBroadcast),
+        isLive: Boolean(item.LiveBroadcast),
+      };
+    })
+    .filter(Boolean);
+}
+
+function enrichMissingIconsFromYes(items, yesItems) {
+  if (!yesItems || yesItems.length === 0) return items;
+
+  const byStart = new Map();
+  const byTitle = new Map();
+  for (const y of yesItems) {
+    if (!y.iconUrl) continue;
+    byStart.set(y.startMs, y.iconUrl);
+    const key = normalizeTitleForMatch(y.rawTitle);
+    if (key && !byTitle.has(key)) {
+      byTitle.set(key, y.iconUrl);
+    }
+  }
+
+  return items.map((it) => {
+    if (it.iconUrl) return it;
+    const exactTimeIcon = byStart.get(it.startMs);
+    if (exactTimeIcon) return { ...it, iconUrl: exactTimeIcon };
+    const titleIcon = byTitle.get(normalizeTitleForMatch(it.rawTitle));
+    if (titleIcon) return { ...it, iconUrl: titleIcon };
+    return it;
+  });
 }
 
 async function buildGuide() {
+  const ch = CHANNELS.mako;
+  let rawItems = [];
+  let source = 'mako';
+  let yesItems = null;
+
   try {
-    console.log(`[Mako] Fetching native JSON data...`);
-    const response = await fetch(MAKO_API_URL, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/122.0.0.0 Safari/537.36',
-        'Accept': 'application/json',
-        'Referer': 'https://www.mako.co.il/'
-      }
-    });
+    rawItems = await fetchMakoItems();
+  } catch (err) {
+    console.warn(`[Keshet 12] Mako API error (${err.message}); trying secondary source...`);
+  }
 
-    const jsonData = await response.json();
-    const programs = jsonData.programs;
+  const cov = inspectCoverage(rawItems);
+  const missingIcons = rawItems.some((it) => !it.iconUrl);
 
-    if (!programs || !Array.isArray(programs)) {
-        console.error(`[Mako Error] Native API blocked or invalid format. Skipping file creation.`);
-        return;
+  if (cov.count === 0 || !cov.hasNow || cov.hoursAhead < 12 || missingIcons) {
+    try {
+      yesItems = await fetchYesSchedule(ch.yesId, 7);
+    } catch (yesErr) {
+      console.warn(`[Keshet 12] Secondary source error (${yesErr.message})`);
     }
+  }
 
-    let perfectXml = `<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Mako Modular Scraper">\n`;
-    perfectXml += `  <channel id="Keshet 12">\n    <display-name>Keshet 12</display-name>\n  </channel>\n`;
-
-    for (const item of programs) {
-      const start = getXMLTVTime(item.StartTimeUTC);
-      const stop = getXMLTVTime(item.StartTimeUTC + item.DurationMs);
-      const dateParts = item.StartTime.split(' ')[0].split('/');
-      const airDate = `${dateParts[2]}-${dateParts[1]}-${dateParts[0]}`;
-
-      let rawTitle = item.ProgramName || 'Unknown';
-      let showTitle = rawTitle;
-      let episodeName = '';
-
-      const dashRegex = /\s*[-–]\s*/;
-      if (dashRegex.test(rawTitle)) {
-        let parts = rawTitle.split(dashRegex);
-        showTitle = parts[0].trim();
-        episodeName = parts.slice(1).join(' - ').trim();
-      }
-
-      let description = item.EventDescription ? item.EventDescription.trim().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') : '';
-      let category = 'Series';
-      let foundInDb = false;
-
-      for (const [knownShow, data] of Object.entries(keshetDatabase)) {
-        if (showTitle.includes(knownShow)) { category = data.type; foundInDb = true; break; }
-      }
-
-      if (!foundInDb) {
-        let isNews = newsKeywords.some(keyword => showTitle.includes(keyword));
-        if (isNews) category = 'News';
-        else if (showTitle.includes('סרט')) category = 'Movie';
-      }
-
-      let iconTag = '';
-      if (item.Picture && !item.Picture.includes('placeHolder')) {
-         iconTag = `    <icon src="${item.Picture}" />\n`;
-      } else if (item.newsLogo) {
-         iconTag = `    <icon src="${item.newsLogo}" />\n`;
-      }
-
-      perfectXml += `  <programme start="${start}" stop="${stop}" channel="Keshet 12">\n`;
-      perfectXml += `    <title lang="he">${showTitle}</title>\n`;
-      if (episodeName) perfectXml += `    <sub-title lang="he">${episodeName}</sub-title>\n`;
-      if (description) perfectXml += `    <desc lang="he">${description}</desc>\n`;
-      perfectXml += `    <category lang="en">${category}</category>\n`;
-      if (category !== 'Movie') perfectXml += `    <episode-num system="original-air-date">${airDate}</episode-num>\n`;
-      perfectXml += iconTag;
-      perfectXml += `  </programme>\n`;
+  if (cov.count > 0 && cov.hasNow && cov.hoursAhead >= 12) {
+    if (missingIcons && yesItems) {
+      rawItems = enrichMissingIconsFromYes(rawItems, yesItems);
     }
+  } else if (yesItems && inspectCoverage(yesItems).count > cov.count) {
+    rawItems = yesItems;
+    source = 'yes';
+  } else {
+    try {
+      const fbItems = await fetchEpgshareChannel(ch.epgshareId);
+      const fbCov = inspectCoverage(fbItems);
+      if (fbCov.count > inspectCoverage(rawItems).count || !inspectCoverage(rawItems).hasNow) {
+        rawItems = fbItems;
+        source = 'epgshare01';
+      }
+    } catch (fbErr) {
+      console.warn(`[Keshet 12] Tertiary fallback error (${fbErr.message})`);
+    }
+  }
 
-    perfectXml += `</tv>`;
-    fs.writeFileSync(OUTPUT_FILE, perfectXml, 'utf-8');
-    console.log(`[Mako] Success! Saved to ${OUTPUT_FILE}`);
-
-  } catch (error) {
-    console.error(`[Mako Error] Native fetch threw an error:`, error.message);
+  const programmes = buildProgrammes(rawItems, ch, KESHET_OVERRIDES);
+  const res = safeWriteChannelXml(OUTPUT_FILE, ch, programmes, 'Keshet 12 EPG Builder');
+  if (res.written) {
+    console.log(
+      `[Keshet 12] Saved ${res.count} programmes via ${source} (now=${res.hasNow}, +${res.hoursAhead}h)`
+    );
   }
 }
 
-buildGuide();
+buildGuide().catch((err) => {
+  console.error(`[Keshet 12] Fatal: ${err.message}`);
+  process.exitCode = 1;
+});
