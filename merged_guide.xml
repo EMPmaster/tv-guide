@@ -957,7 +957,7 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="Keshet 12">
     <title lang="he">כמעט סוף שבוע עם אבי כאכון</title>
-    <desc lang="he">תכנית הפנאי והתרבות החדשה של קשת עם המלצות לבילוי בסוף השבוע. משתתפים: רוסלנה רודינה, אלי מזרחי, כתבי mako ועוד</desc>
+    <desc lang="he">אבי כאכון בתוכנית הפנאי והתרבות החדשה של קשת, עם המלצות לבילוי בסוף השבוע, בהשתתפות רוסלנה רודינה, טיילור מלכוב, שלומי יפרח, כתבי mako ועוד</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22872011_03698bb2ba269a44.jpg" />
@@ -998,14 +998,14 @@
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22871881_992a16c422416061.jpg" />
   </programme>
-  <programme start="20261217193000 +0000" stop="20261217205400 +0000" channel="Keshet 12">
+  <programme start="20261217193000 +0000" stop="20261217205900 +0000" channel="Keshet 12">
     <title lang="he">עובדה</title>
     <desc lang="he">תכנית התחקירים המובילה בישראל. אילנה דיין וצוות הכתבים של &quot;עובדה&quot; מביאים למסך חשיפות בלעדיות, ראיונות עם הדמויות הכי מרתקות וסיפורים שנכנסים ישר ללב</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22872015_a6b67a1a0227ddcd.jpg" />
   </programme>
-  <programme start="20261217205500 +0000" stop="20261217211500 +0000" channel="Keshet 12">
+  <programme start="20261217210000 +0000" stop="20261217211500 +0000" channel="Keshet 12">
     <title lang="he">עובדה</title>
     <sub-title lang="he">אולפן</sub-title>
     <desc lang="he">תכנית התחקירים המובילה בישראל. אילנה דיין וצוות הכתבים של &quot;עובדה&quot; מביאים למסך חשיפות בלעדיות, ראיונות עם הדמויות הכי מרתקות וסיפורים שנכנסים ישר ללב</desc>
@@ -1013,21 +1013,21 @@
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22872016_a1b23665cae87f4c.jpg" />
   </programme>
-  <programme start="20261217211500 +0000" stop="20261217221500 +0000" channel="Keshet 12">
+  <programme start="20261217211500 +0000" stop="20261217220500 +0000" channel="Keshet 12">
     <title lang="he">דוח מצב עם עינב וירון</title>
     <desc lang="he">עינב גלילי וירון אברהם מסכמים את השבוע עם הדיווחים והחדשות עם פאנל כתבים ופרשנים</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22872021_af0a756bc0f1dc3a.jpg" />
   </programme>
-  <programme start="20261217221500 +0000" stop="20261217225000 +0000" channel="Keshet 12">
+  <programme start="20261217220500 +0000" stop="20261217225000 +0000" channel="Keshet 12">
     <title lang="he">הקומה ה-12 עם ליאון רוזנברג</title>
     <desc lang="he">מגזין הנדל&quot;ן של קשת המסכם את כל מה שקורה בשוק הבנייה, הדיור והעיצוב בישראל. בהנחיית ליאון רוזנברג</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22871897_ae88313bebf6eb79.jpg" />
   </programme>
-  <programme start="20261217225000 +0000" stop="20261217231000 +0000" channel="Keshet 12">
+  <programme start="20261217225000 +0000" stop="20261217225500 +0000" channel="Keshet 12">
     <title lang="he">מבחני הדרכים של אוטו</title>
     <sub-title lang="he">סוזוקי e ויטארה</sub-title>
     <desc lang="he">סוזוקי נכנסת באיחור לחגיגה החשמלית עם דגם קטן, בעל טווח צנוע ותג מחיר שעל פניו נראה מאוד לא תחרותי. איפה בכל זאת החוזקות שלו ולמי הוא בכל זאת יכול להתאים?</desc>
@@ -1035,7 +1035,15 @@
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22872026_61b72aac04118eba.jpg" />
   </programme>
-  <programme start="20261217231000 +0000" stop="20261217233500 +0000" channel="Keshet 12">
+  <programme start="20261217225500 +0000" stop="20261217230000 +0000" channel="Keshet 12">
+    <title lang="he">אברי ושרקי + אחד</title>
+    <desc lang="he">״אברי ושרקי + אחד״ מביאה מדי לילה ריאיון אחד מעמיק ומרחיב דעת עם האנשים שלא תשמעו במהלך היום. והפעם: חן גולדשטיין אלמוג</desc>
+    <category lang="en">News</category>
+    <episode-num system="original-air-date">2026-12-18</episode-num>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23036928_28c9c57ac2cc5327.jpg" />
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261217233500 +0000" channel="Keshet 12">
     <title lang="he">קקטוס הזהב הפודקאסט</title>
     <sub-title lang="he">גידי מרק</sub-title>
     <desc lang="he">קקטוס הזהב, הפודקאסט של עולם השיווק והפרסום, מארח את האנשים שמאחורי המותגים המצליחים בישראל</desc>
@@ -1052,13 +1060,14 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872145_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20261218005000 +0000" stop="20261218010500 +0000" channel="Keshet 12">
+  <programme start="20261218004500 +0000" stop="20261218011500 +0000" channel="Keshet 12">
     <title lang="he">ארומה ישראלית</title>
+    <desc lang="he">ארומה ישראלית</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
   </programme>
-  <programme start="20261218012000 +0000" stop="20261218023500 +0000" channel="Keshet 12">
+  <programme start="20261218011500 +0000" stop="20261218023000 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">האויבת של רותי ברודו</sub-title>
     <desc lang="he">המתמודדים יוצרים מנות גורמה מחומרים מאתגרים שמשאירים את השופטים בהלם! תתכוננו להמצאה המבריקה של יובל מקינואה שהפתיעה את כולם. האם רותי ברודו, שהקינואה היא האויבת שלה, תתאהב גם?</desc>
@@ -1067,7 +1076,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872145_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20261218023500 +0000" stop="20261218030500 +0000" channel="Keshet 12">
+  <programme start="20261218023000 +0000" stop="20261218030500 +0000" channel="Keshet 12">
     <title lang="he">המרכיב העיקרי</title>
     <sub-title lang="he">במטבח של אבי ביטון</sub-title>
     <desc lang="he">השף אבי ביטון מבשל עם חומר גלם אחד שאנחנו הישראלים אוהבים ומכין ממנו את המנות הכי טעימות. והפעם: בשר טחון - קבב רומני. קציצות עוף בתרד וקציצות עגל על חצילים שרופים ועגבניות מנומרות</desc>
@@ -1076,16 +1085,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22871894_fc1e098486e1b2fd.jpg" />
   </programme>
-  <programme start="20261218030500 +0000" stop="20261218031500 +0000" channel="Keshet 12">
-    <title lang="he">מבחני הדרכים של אוטו</title>
-    <sub-title lang="he">סוזוקי e ויטארה</sub-title>
-    <desc lang="he">סוזוקי נכנסת באיחור לחגיגה החשמלית עם דגם קטן, בעל טווח צנוע ותג מחיר שעל פניו נראה מאוד לא תחרותי. איפה בכל זאת החוזקות שלו ולמי הוא בכל זאת יכול להתאים?</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23023711_61b72aac04118eba.jpg" />
-  </programme>
-  <programme start="20261218031500 +0000" stop="20261218040000 +0000" channel="Keshet 12">
+  <programme start="20261218031500 +0000" stop="20261218035700 +0000" channel="Keshet 12">
     <title lang="he">דוח מצב עם עינב וירון</title>
     <desc lang="he">עינב גלילי וירון אברהם מסכמים את השבוע עם הדיווחים והחדשות עם פאנל כתבים ופרשנים</desc>
     <category lang="en">News</category>
