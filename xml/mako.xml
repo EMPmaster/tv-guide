@@ -86,8 +86,8 @@
     <icon src="https://img.mako.co.il/epg/22871891_dec6f8bdcdc05395.jpg" />
   </programme>
   <programme start="20261217145500 +0000" stop="20261217155500 +0000" channel="Keshet 12">
-    <title lang="he">חמש עם רפי רשף</title>
-    <desc lang="he">רצועת האקטואליה היומית עם רפי רשף. הראיונות המרכזיים עם האנשים שעושים את החדשות, סיפורי היום שעל הפרק, והפאנל הפוליטי שמנתח את אירועי השעה</desc>
+    <title lang="he">חמש עם ירון אברהם</title>
+    <desc lang="he">בהגשת ירון אברהם. הראיונות המרכזיים עם האנשים שעושים את החדשות, סיפורי היום שעל הפרק, והפאנל הפוליטי שמנתח את אירועי השעה</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22871892_fbeeb19404fbcc7b.jpg" />
@@ -109,14 +109,15 @@
   <programme start="20261217175000 +0000" stop="20261217193000 +0000" channel="Keshet 12">
     <title lang="he">חדשות הערב</title>
     <sub-title lang="he">המהדורה המרכזית</sub-title>
-    <desc lang="he">יונית לוי ודני קושמרו מדווחים על כל מה שקורה בארץ ובעולם. הכתבים והפרשנים של החדשות 12 מעדכנים על האירועים הבולטים שהיו, וחושפים את מה שאחרים מנסים להסתיר</desc>
-    <category lang="en">News</category>
+    <desc lang="he">המהדורה המרכזית דני קושמרו. תיעודים חדשים מליל הפרעות בצפון והאלימות כלפי ערבים, סיפורו של סגן אלקנה לוי – מהפציעה הקשה בעזה לחזרה לפיקוד וגם: מוסף הטיולים ביער הקסום</desc>
+    <category lang="en">Documentary</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22871881_992a16c422416061.jpg" />
   </programme>
   <programme start="20261217193000 +0000" stop="20261217205900 +0000" channel="Keshet 12">
     <title lang="he">עובדה</title>
-    <desc lang="he">תכנית התחקירים המובילה בישראל. אילנה דיין וצוות הכתבים של &quot;עובדה&quot; מביאים למסך חשיפות בלעדיות, ראיונות עם הדמויות הכי מרתקות וסיפורים שנכנסים ישר ללב</desc>
+    <sub-title lang="he">איזנקוט, כל הדרך לבלפור</sub-title>
+    <desc lang="he">עובדה פותחת עונה עם תיעוד נדיר של מהפך מבפנים. בן שני היה עם גדי איזנקוט והצוות שלו בלילות הארוכים והדרמטיים, מליל הבחירות ועד שהתיישב בפעם הראשונה על כסא ראש הממשלה</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22872015_a6b67a1a0227ddcd.jpg" />
@@ -124,7 +125,7 @@
   <programme start="20261217210000 +0000" stop="20261217211500 +0000" channel="Keshet 12">
     <title lang="he">עובדה</title>
     <sub-title lang="he">אולפן</sub-title>
-    <desc lang="he">תכנית התחקירים המובילה בישראל. אילנה דיין וצוות הכתבים של &quot;עובדה&quot; מביאים למסך חשיפות בלעדיות, ראיונות עם הדמויות הכי מרתקות וסיפורים שנכנסים ישר ללב</desc>
+    <desc lang="he">עובדה פותחת עונה עם תיעוד נדיר של מהפך מבפנים. בן שני היה עם גדי איזנקוט והצוות שלו בלילות הארוכים והדרמטיים, מליל הבחירות ועד שהתיישב בפעם הראשונה על כסא ראש הממשלה</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-17</episode-num>
     <icon src="https://img.mako.co.il/epg/22872016_a1b23665cae87f4c.jpg" />
@@ -138,26 +139,18 @@
   </programme>
   <programme start="20261217220500 +0000" stop="20261217225000 +0000" channel="Keshet 12">
     <title lang="he">הקומה ה-12 עם ליאון רוזנברג</title>
-    <desc lang="he">מגזין הנדל&quot;ן של קשת המסכם את כל מה שקורה בשוק הבנייה, הדיור והעיצוב בישראל. בהנחיית ליאון רוזנברג</desc>
+    <desc lang="he">מגזין הנדל&quot;ן של קשת. האם שרת האוצר ושר הבינוי יצליחו להוציא את שוק הנדל״ן מהבוץ, הרובוטים שמגיעים לאתרי הבנייה ומחליפים פועלים, והצבעים שמחזירים חיים לעיצוב הבית</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22871897_ae88313bebf6eb79.jpg" />
   </programme>
-  <programme start="20261217225000 +0000" stop="20261217225500 +0000" channel="Keshet 12">
+  <programme start="20261217225000 +0000" stop="20261217230000 +0000" channel="Keshet 12">
     <title lang="he">מבחני הדרכים של אוטו</title>
     <sub-title lang="he">סוזוקי e ויטארה</sub-title>
     <desc lang="he">סוזוקי נכנסת באיחור לחגיגה החשמלית עם דגם קטן, בעל טווח צנוע ותג מחיר שעל פניו נראה מאוד לא תחרותי. איפה בכל זאת החוזקות שלו ולמי הוא בכל זאת יכול להתאים?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22872026_61b72aac04118eba.jpg" />
-  </programme>
-  <programme start="20261217225500 +0000" stop="20261217230000 +0000" channel="Keshet 12">
-    <title lang="he">אברי ושרקי + אחד</title>
-    <desc lang="he">״אברי ושרקי + אחד״ מביאה מדי לילה ריאיון אחד מעמיק ומרחיב דעת עם האנשים שלא תשמעו במהלך היום. והפעם: חן גולדשטיין אלמוג</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2026-12-18</episode-num>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23036928_28c9c57ac2cc5327.jpg" />
   </programme>
   <programme start="20261217230000 +0000" stop="20261217233500 +0000" channel="Keshet 12">
     <title lang="he">קקטוס הזהב הפודקאסט</title>
@@ -167,7 +160,7 @@
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22872020_e0eb35726a3dfd0e.jpg" />
   </programme>
-  <programme start="20261217233500 +0000" stop="20261217234000 +0000" channel="Keshet 12">
+  <programme start="20261217233500 +0000" stop="20261218004500 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">המנות שהופכות עולם, פרק הדחה</sub-title>
     <desc lang="he">המנות הכי מסורתיות הופכות למנות הכי חדשניות. סושי מרוקאי, קובה תאילנדי, שניצל יפני ועוד ועוד. אבל שימו לב לקציצה אחת שתהפוך עולם ותפיל את השופטים. פרק הדחה כפול! מי ינצח ומי ילך הביתה?</desc>
@@ -176,14 +169,14 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872145_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20261218004500 +0000" stop="20261218011500 +0000" channel="Keshet 12">
+  <programme start="20261218004500 +0000" stop="20261218012000 +0000" channel="Keshet 12">
     <title lang="he">ארומה ישראלית</title>
     <desc lang="he">ארומה ישראלית</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
   </programme>
-  <programme start="20261218011500 +0000" stop="20261218023000 +0000" channel="Keshet 12">
+  <programme start="20261218012000 +0000" stop="20261218023000 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">האויבת של רותי ברודו</sub-title>
     <desc lang="he">המתמודדים יוצרים מנות גורמה מחומרים מאתגרים שמשאירים את השופטים בהלם! תתכוננו להמצאה המבריקה של יובל מקינואה שהפתיעה את כולם. האם רותי ברודו, שהקינואה היא האויבת שלה, תתאהב גם?</desc>
@@ -192,7 +185,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872145_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20261218023000 +0000" stop="20261218030500 +0000" channel="Keshet 12">
+  <programme start="20261218023000 +0000" stop="20261218025500 +0000" channel="Keshet 12">
     <title lang="he">המרכיב העיקרי</title>
     <sub-title lang="he">במטבח של אבי ביטון</sub-title>
     <desc lang="he">השף אבי ביטון מבשל עם חומר גלם אחד שאנחנו הישראלים אוהבים ומכין ממנו את המנות הכי טעימות. והפעם: בשר טחון - קבב רומני. קציצות עוף בתרד וקציצות עגל על חצילים שרופים ועגבניות מנומרות</desc>
@@ -201,7 +194,16 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22871894_fc1e098486e1b2fd.jpg" />
   </programme>
-  <programme start="20261218031500 +0000" stop="20261218035700 +0000" channel="Keshet 12">
+  <programme start="20261218025500 +0000" stop="20261218031500 +0000" channel="Keshet 12">
+    <title lang="he">מבחני הדרכים של אוטו</title>
+    <sub-title lang="he">ראם רבל</sub-title>
+    <desc lang="he">באמריקה, טנדר הוא לא רק כלי עבודה, הוא סגנון חיים שלם. גרסת הרבל של הראם 2500 עם מנוע בנזין ענק וצמא מנסה להביא לכאן טעימה מהרוח האמריקנית הזו, רוח? סופה!</desc>
+    <category lang="en">Series</category>
+    <episode-num system="original-air-date">2026-12-18</episode-num>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23041512_61b72aac04118eba.jpg" />
+  </programme>
+  <programme start="20261218031500 +0000" stop="20261218040000 +0000" channel="Keshet 12">
     <title lang="he">דוח מצב עם עינב וירון</title>
     <desc lang="he">עינב גלילי וירון אברהם מסכמים את השבוע עם הדיווחים והחדשות עם פאנל כתבים ופרשנים</desc>
     <category lang="en">News</category>
@@ -253,21 +255,22 @@
   </programme>
   <programme start="20261218091000 +0000" stop="20261218095000 +0000" channel="Keshet 12">
     <title lang="he">מנחם ותחיה בדרכים</title>
-    <desc lang="he">מנחם ותחיה הורוביץ יוצאים בכל שבוע לעיר אחרת, כדי להכיר את ישראל דרך האנשים, הטעמים, ההיסטוריה והסיפורים שמרכיבים אותה</desc>
+    <desc lang="he">מנחם ותחיה הורוביץ יוצאים בכל שבוע לעיר אחרת, כדי להכיר את ישראל דרך האנשים, הטעמים, ההיסטוריה והסיפורים שמרכיבים אותה. והפעם: חוף הכרמל</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22892057_d0351583024f5449.jpg" />
   </programme>
   <programme start="20261218095000 +0000" stop="20261218103500 +0000" channel="Keshet 12">
     <title lang="he">השיעור השבועי עם סיון רהב מאיר</title>
-    <desc lang="he">שיעורה השבועי של סיון רהב מאיר, בכל שישי נקבל את השבת עם זווית אקטואלית על פרשת השבוע</desc>
+    <desc lang="he">איך ממשיכים את האור של חנוכה לתוך השגרה? מה הפרשה מלמדת אותנו על נקמה ועל פיוס? השיעור השבועי עם סיון רהב-מאיר. מוזמנים להצטרף, מוזמנים לשתף</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22872031_7c09390b3ef02da6.jpg" />
   </programme>
   <programme start="20261218103500 +0000" stop="20261218104500 +0000" channel="Keshet 12">
     <title lang="he">גיא פינס</title>
-    <desc lang="he">גיא פינס עם מיטב הכתבות הכי חמות בחדשות הבידור - הסיפורים האחרונים, הכוכבים הנוצצים והשערוריות המרתקות ביותר בארץ ובעולם</desc>
+    <sub-title lang="he">עדן מתקילה את אושר</sub-title>
+    <desc lang="he">עדן פינס, מאיה קיי ושלומית מלכה באמת או חובה, וגם סטיבן שלפיברג חוגג שמונים</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <previously-shown />
@@ -275,7 +278,7 @@
   </programme>
   <programme start="20261218104500 +0000" stop="20261218112000 +0000" channel="Keshet 12">
     <title lang="he">הקומה ה-12 עם ליאון רוזנברג</title>
-    <desc lang="he">מגזין הנדל&quot;ן של קשת המסכם את כל מה שקורה בשוק הבנייה, הדיור והעיצוב בישראל. בהנחיית ליאון רוזנברג</desc>
+    <desc lang="he">מגזין הנדל&quot;ן של קשת. האם שרת האוצר ושר הבינוי יצליחו להוציא את שוק הנדל״ן מהבוץ, הרובוטים שמגיעים לאתרי הבנייה ומחליפים פועלים, והצבעים שמחזירים חיים לעיצוב הבית</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <previously-shown />
@@ -283,7 +286,7 @@
   </programme>
   <programme start="20261218112000 +0000" stop="20261218120000 +0000" channel="Keshet 12">
     <title lang="he">חדשות הוולנס עם מרב מילר</title>
-    <desc lang="he">התכנית שתעזור לכם למצוא איזון בתוך קצב החיים המסחרר, עומס היומיום והכותרות שלא עוצרות. בכל שבוע נביא כלים פרקטיים ועצות מומחים, שיעזרו לשפר את איכות החיים. בהגשת: מרב מילר</desc>
+    <desc lang="he">מהי הדרך לשמור על הרומנטיקה בזוגיות לאורך זמן, איך משנים את המשקפת שדרכה אנחנו מסתכלים על העולם, וכמה טיפים שיעזרו לכם לישון הרבה יותר טוב</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <icon src="https://img.mako.co.il/epg/22871928_83d9bc2f7ad31f71.jpg" />
@@ -332,21 +335,22 @@
   </programme>
   <programme start="20261218200000 +0000" stop="20261218205900 +0000" channel="Keshet 12">
     <title lang="he">אורי חזקיה</title>
-    <sub-title lang="he">סטנדאפ חדש ועצבני</sub-title>
-    <desc lang="he">שישי בלי ברקסים עם אורי חזקיה! למה להתעצבן אם אפשר לצחוק על זה? אורי חזקיה במופע סטנדאפ חדש ועצבני, חוטף את הקריזה בשביל כולנו</desc>
+    <sub-title lang="he">המופע הענק</sub-title>
+    <desc lang="he">ארבע שנים חיכינו – המופע החדש של אורי חזקיה – יותר גדול, יותר מצחיק ויותר חזקיה!</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
-    <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
+    <icon src="https://img.mako.co.il/epg/22911914_43352340a8a2192d.jpg" />
   </programme>
-  <programme start="20261218210000 +0000" stop="20261218222000 +0000" channel="Keshet 12">
+  <programme start="20261218210000 +0000" stop="20261218220500 +0000" channel="Keshet 12">
     <title lang="he">ארץ נהדרת</title>
-    <desc lang="he">ארץ נהדרת בעונה חדשה עם איל קיציס, אלי פיניש, עלמה זק, מריאנו אידלמן, ליאת הר לב, שני כהן, יובל סמו, ערן זרחוביץ&apos; ועוד</desc>
+    <sub-title lang="he">התנגשות בחפיפה</sub-title>
+    <desc lang="he">אחרי כניסת הממשלה החדשה, מה יקרה בחפיפה כשכ״ץ יפגוש את ליברמן ובן גביר את יאיר גולן? וגם: נגלה מה באמת גרם לבנט להסתובב, ונכיר את גורו הכושר שכולן מדברות עליו</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-18</episode-num>
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872083_07a799c5de04145b.jpg" />
   </programme>
-  <programme start="20261218222000 +0000" stop="20261218223000 +0000" channel="Keshet 12">
+  <programme start="20261218220500 +0000" stop="20261218233500 +0000" channel="Keshet 12">
     <title lang="he">הכוכב הבא לאירוויזיון</title>
     <sub-title lang="he">מבחן הכיסא החם</sub-title>
     <desc lang="he">הקרב על האירוויזיון מתחיל! יעל אלבו, משי קלינשטיין ואיתי קר במבחן הכיסא החם. מי יישב אחרון על הכיסא ויודח מהכוכב הבא בהכרעה גורלית?</desc>
@@ -355,7 +359,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872136_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20261218235000 +0000" stop="20261219002000 +0000" channel="Keshet 12">
+  <programme start="20261218233500 +0000" stop="20261219010500 +0000" channel="Keshet 12">
     <title lang="he">חיים ומעיין</title>
     <desc lang="he">חיים ומעיין רגע לפני כניסת השבת, מנתחים את האירועים האקטואליים של השבוע עם האנשים שהשפיעו על המציאות בישראל</desc>
     <category lang="en">Series</category>
@@ -363,15 +367,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872051_ef4f433246faac77.jpg" />
   </programme>
-  <programme start="20261219002000 +0000" stop="20261219004000 +0000" channel="Keshet 12">
-    <title lang="he">הבתים היפים בישראל</title>
-    <desc lang="he">המעצב דניאל חסון פוגש את האדריכלית ורד בלטמן כהן בבית בו האדריכלות מנצלת את הטופוגרפיה באופן מושלם, ואת צמד האדריכלים תמר ועדי סמט בבית שהוא חגיגה של קיימות ומשפחתיות</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2026-12-19</episode-num>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23032768_593900d083765d68.jpg" />
-  </programme>
-  <programme start="20261219005500 +0000" stop="20261219020500 +0000" channel="Keshet 12">
+  <programme start="20261219010500 +0000" stop="20261219013000 +0000" channel="Keshet 12">
     <title lang="he">המרכיב העיקרי</title>
     <sub-title lang="he">במטבח של אבי ביטון</sub-title>
     <desc lang="he">המרכיב העיקרי, השף אבי ביטון מבשל עם חומר גלם אחד שאנחנו הישראלים אוהבים ומכין ממנו את המנות הכי טעימות. והפעם: בצק פילו. סביח פילו, בורקס פילו במחבת ומוס מסקרפונה על פילו</desc>
@@ -379,6 +375,24 @@
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872131_fc1e098486e1b2fd.jpg" />
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="Keshet 12">
+    <title lang="he">סברי מרנן</title>
+    <sub-title lang="he">ערב התרמה</sub-title>
+    <desc lang="he">בדיוק כשיש ערב התרמה בקאנטרי, שאותו מארגנת ריקי, פנחס מגלה סימני מחלה. מי ישמור עליו?</desc>
+    <category lang="en">Series</category>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23038960_373ccd77683b9135.jpg" />
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219022000 +0000" channel="Keshet 12">
+    <title lang="he">סברי מרנן</title>
+    <sub-title lang="he">נהיגה מונעת</sub-title>
+    <desc lang="he">באופן מפתיע, אירועי השבת בבית משפחת חסון עוזרים לשי לעבור את בחינת הנהיגה מונעת שלו</desc>
+    <category lang="en">Series</category>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23038960_373ccd77683b9135.jpg" />
   </programme>
   <programme start="20261219022000 +0000" stop="20261219040000 +0000" channel="Keshet 12">
     <title lang="he">אופירה אוחנה סרי</title>
@@ -395,21 +409,14 @@
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <icon src="https://img.mako.co.il/epg/22872060_ec5e7eeebe000ed7.jpg" />
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219052000 +0000" channel="Keshet 12">
+  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="Keshet 12">
     <title lang="he">בא לי לדעת</title>
     <desc lang="he">מגזין טלוויזיוני שבועי חדש לילדים: מדע וטכנולוגיה, תגליות חדשות, תרבות, ספורט, בעלי חיים ועוד</desc>
     <category lang="en">Sports</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <icon src="https://img.mako.co.il/epg/22872061_e3b442c3c9232196.jpg" />
   </programme>
-  <programme start="20261219052000 +0000" stop="20261219055000 +0000" channel="Keshet 12">
-    <title lang="he">זה כל הסיפור -אלכס ליבק</title>
-    <desc lang="he">זה כל הסיפור - שיחה גלויה עם אנשי תרבות</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2026-12-19</episode-num>
-    <icon src="https://img.mako.co.il/epg/23023907_d041fd0ac4c41161.jpg" />
-  </programme>
-  <programme start="20261219055000 +0000" stop="20261219072000 +0000" channel="Keshet 12">
+  <programme start="20261219053000 +0000" stop="20261219064000 +0000" channel="Keshet 12">
     <title lang="he">גלית ואילנית</title>
     <desc lang="he">גלית גוטמן ואילנית לוי מקבלות את סוף השבוע בתכנית אירוח עם כל האנשים הכי מעניינים</desc>
     <category lang="en">Series</category>
@@ -417,7 +424,15 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872030_7bb35ca7f1d95827.jpg" />
   </programme>
-  <programme start="20261219072000 +0000" stop="20261219092000 +0000" channel="Keshet 12">
+  <programme start="20261219064000 +0000" stop="20261219072000 +0000" channel="Keshet 12">
+    <title lang="he">זה כל הסיפור</title>
+    <sub-title lang="he">אלכס ליבק</sub-title>
+    <desc lang="he">חתן פרס ישראל הצלם אלכס ליבק, 82, מציג תערוכה רטרוספקטיבית ראשונה וחוזר לאלפי התמונות שצילם ובהן זו שהביאה לחשיפת פרשת קו 300 והמוני רגעים מחבית חומר הנפץ של יחסי המתנחלים והפלסטינים</desc>
+    <category lang="en">Series</category>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
+    <icon src="https://img.mako.co.il/epg/23023907_d041fd0ac4c41161.jpg" />
+  </programme>
+  <programme start="20261219072000 +0000" stop="20261219093000 +0000" channel="Keshet 12">
     <title lang="he">אופירה אוחנה סרי</title>
     <desc lang="he">אופירה אוחנה סרי עם האורחים והסיפורים המעניינים, השאלות הקשות והרגעים הלא צפויים</desc>
     <category lang="en">Series</category>
@@ -425,19 +440,19 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872076_aa7e490eb632aaf4.jpg" />
   </programme>
-  <programme start="20261219092000 +0000" stop="20261219100000 +0000" channel="Keshet 12">
+  <programme start="20261219093000 +0000" stop="20261219101000 +0000" channel="Keshet 12">
     <title lang="he">רפי רשף</title>
     <sub-title lang="he">אינטימי - איל חולתא</sub-title>
-    <desc lang="he">רפי רשף בשיחה אישית עם האנשים הכי מסקרנים בישראל - אחד על אחד באולפן</desc>
+    <desc lang="he">רפי רשף בשיחה עם ראש המל&quot;ל לשעבר, איל חולתא. על מה הוא בכל זאת מסכים לחשוף על שנותיו במוסד? מה היה חלקו במבצע הביפרים? והאם הרים טלפון לנפתלי בנט ברגעים שבהם ננטש על ידי חברי מפלגתו?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872085_705d7ea8f2fc6cc0.jpg" />
   </programme>
-  <programme start="20261219100000 +0000" stop="20261219114500 +0000" channel="Keshet 12">
+  <programme start="20261219101000 +0000" stop="20261219114500 +0000" channel="Keshet 12">
     <title lang="he">הכוכב הבא לאירוויזיון</title>
     <sub-title lang="he">מבחן הכיסא החם</sub-title>
-    <desc lang="he">הכוכב הבא לאירוויזיון בעונה עם מהפכה בתחרות ומהפכה בשולחן השופטים. מי ייצג אותנו באירוויזיון 2027?</desc>
+    <desc lang="he">הקרב על האירוויזיון מתחיל! יעל אלבו, משי קלינשטיין ואיתי קר במבחן הכיסא החם. מי יישב אחרון על הכיסא ויודח מהכוכב הבא בהכרעה גורלית?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <previously-shown />
@@ -445,7 +460,8 @@
   </programme>
   <programme start="20261219114500 +0000" stop="20261219130000 +0000" channel="Keshet 12">
     <title lang="he">ארץ נהדרת</title>
-    <desc lang="he">ארץ נהדרת בעונה חדשה עם איל קיציס, אלי פיניש, עלמה זק, מריאנו אידלמן, ליאת הר לב, שני כהן, יובל סמו, ערן זרחוביץ&apos; ועוד</desc>
+    <sub-title lang="he">התנגשות בחפיפה</sub-title>
+    <desc lang="he">אחרי כניסת הממשלה החדשה, מה יקרה בחפיפה כשכ״ץ יפגוש את ליברמן ובן גביר את יאיר גולן? וגם: נגלה מה באמת גרם לבנט להסתובב, ונכיר את גורו הכושר שכולן מדברות עליו</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <previously-shown />
@@ -473,48 +489,48 @@
     <icon src="https://img.mako.co.il/epg/22872066_f35cf6e56ad44590.jpg" />
   </programme>
   <programme start="20261219175000 +0000" stop="20261219193000 +0000" channel="Keshet 12">
-    <title lang="he">חדשות סוף השבוע עם דנה ויס</title>
-    <desc lang="he">דנה ויס מגישה לכם את סיכום חדשות השבת, ואת כתבות המגזין על הנושאים שנוגעים לחיים של כל אחד ואחת מאיתנו</desc>
+    <title lang="he">חדשות סוף השבוע עם קרן מרציאנו</title>
+    <desc lang="he">קרן מרציאנו מגישה לכם את סיכום חדשות השבת, ואת כתבות המגזין על הנושאים שנוגעים לחיים של כל אחד ואחת מאיתנו</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <icon src="https://img.mako.co.il/epg/22872067_074b32eec21eefd5.jpg" />
   </programme>
-  <programme start="20261219193000 +0000" stop="20261219211500 +0000" channel="Keshet 12">
+  <programme start="20261219193000 +0000" stop="20261219211200 +0000" channel="Keshet 12">
     <title lang="he">הכוכב הבא לאירוויזיון</title>
     <desc lang="he">הכוכב הבא לאירוויזיון בעונה עם מהפכה בתחרות ומהפכה בשולחן השופטים. מי ייצג אותנו באירוויזיון 2027?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <icon src="https://img.mako.co.il/epg/22871898_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20261219211500 +0000" stop="20261219212000 +0000" channel="Keshet 12">
+  <programme start="20261219211200 +0000" stop="20261219211500 +0000" channel="Keshet 12">
     <title lang="he">הגרלת הלוטו</title>
     <desc lang="he">תוצאות הגרלת הלוטו בשידור חי</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-19</episode-num>
     <icon src="https://img.mako.co.il/epg/22872080_3365e1156bfe12dc.jpg" />
   </programme>
-  <programme start="20261219212000 +0000" stop="20261219221000 +0000" channel="Keshet 12">
-    <title lang="he">אברי ושרקי,פרק 182</title>
+  <programme start="20261219211500 +0000" stop="20261219220500 +0000" channel="Keshet 12">
+    <title lang="he">אברי ושרקי</title>
     <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
     <category lang="en">News</category>
-    <episode-num system="onscreen">S1E182</episode-num>
+    <episode-num system="original-air-date">2026-12-19</episode-num>
     <icon src="https://img.mako.co.il/epg/22871901_0e9f49752ccb497a.jpg" />
   </programme>
-  <programme start="20261219221000 +0000" stop="20261219225000 +0000" channel="Keshet 12">
+  <programme start="20261219220500 +0000" stop="20261219224500 +0000" channel="Keshet 12">
     <title lang="he">הבתים היפים בישראל</title>
     <desc lang="he">המעצב דניאל חסון פוגש את המעצב אורון מילשטיין בדירה שלו שכולה השראות מעולם האופנה, ואת המעצבת מורן סופר בדירה מלוטשת ואלגנטית</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-20</episode-num>
     <icon src="https://img.mako.co.il/epg/22872069_593900d083765d68.jpg" />
   </programme>
-  <programme start="20261219225000 +0000" stop="20261219233500 +0000" channel="Keshet 12">
+  <programme start="20261219224500 +0000" stop="20261219232000 +0000" channel="Keshet 12">
     <title lang="he">סודות הנדל&quot;ן</title>
-    <desc lang="he">מגזין שבועי בהנחיית עורכת הדין דפנה שחר הפותח דלת לזירה הנדל&quot;נית בארץ ובחו״ל</desc>
+    <desc lang="he">מגזין שבועי בהנחיית עו&quot;ד דפנה שחר הפותח דלת לזירה הנדלנית בארץ ובחו״ל. והפעם: רועי גבאי, ראש עיריית יבנה, על יבנה מזרח ועל התשתיות שצריכות להגיע לפני האכלוס</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-20</episode-num>
     <icon src="https://img.mako.co.il/epg/22872070_edd5f6a39d75de6f.jpg" />
   </programme>
-  <programme start="20261219233500 +0000" stop="20261220002500 +0000" channel="Keshet 12">
+  <programme start="20261219232000 +0000" stop="20261220000500 +0000" channel="Keshet 12">
     <title lang="he">כמעט שבת שלום</title>
     <desc lang="he">אבי כאכון מארח זמרים ואורחים שיעשו לכם את השבת</desc>
     <category lang="en">Series</category>
@@ -522,7 +538,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872073_70156c288b40a01b.jpg" />
   </programme>
-  <programme start="20261220002500 +0000" stop="20261220013500 +0000" channel="Keshet 12">
+  <programme start="20261220000500 +0000" stop="20261220011000 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">קרב הכיסונים הגדול! פרק הדחה</sub-title>
     <desc lang="he">משימת הבצקים הכי טעימה של העונה עם קרב הכיסונים הגדול! החינקלי המפורסם של רותי, הוורניקה של מישל, הדושפרה של חיים, הגוז&apos;גיז&apos;ה של נתנאל! מי ינצח בקרב הכי מותח והכי מגרה? ומי ילך הביתה?</desc>
@@ -531,7 +547,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872145_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20261220013500 +0000" stop="20261220020500 +0000" channel="Keshet 12">
+  <programme start="20261220011000 +0000" stop="20261220014000 +0000" channel="Keshet 12">
     <title lang="he">אושר כהן</title>
     <sub-title lang="he">השירים</sub-title>
     <desc lang="he">מיטב השירים של אושר כהן</desc>
@@ -540,7 +556,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872072_baae68b3e2a5134e.jpg" />
   </programme>
-  <programme start="20261220020500 +0000" stop="20261220023000 +0000" channel="Keshet 12">
+  <programme start="20261220014000 +0000" stop="20261220020500 +0000" channel="Keshet 12">
     <title lang="he">המרכיב העיקרי</title>
     <sub-title lang="he">במטבח של אבי ביטון</sub-title>
     <desc lang="he">השף אבי ביטון מבשל עם חומר גלם אחד שאנחנו הישראלים אוהבים ומכין ממנו את המנות הכי טעימות. והפעם: פתיתים. השף אבי ביטון יכין ריזוטו פתיתים, פתיתים מעורב ירושלמי, קובה סינייה מפתיתים</desc>
@@ -548,6 +564,14 @@
     <episode-num system="original-air-date">2026-12-20</episode-num>
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22871894_fc1e098486e1b2fd.jpg" />
+  </programme>
+  <programme start="20261220020500 +0000" stop="20261220023000 +0000" channel="Keshet 12">
+    <title lang="he">אברי ושרקי + אחד</title>
+    <desc lang="he">״אברי ושרקי + אחד״ מביאה מדי לילה ריאיון אחד מעמיק ומרחיב דעת עם האנשים שלא תשמעו במהלך היום. והפעם: סופי צדקה</desc>
+    <category lang="en">News</category>
+    <episode-num system="original-air-date">2026-12-20</episode-num>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23041551_28c9c57ac2cc5327.jpg" />
   </programme>
   <programme start="20261220023000 +0000" stop="20261220040000 +0000" channel="Keshet 12">
     <title lang="he">אופירה אוחנה סרי</title>
