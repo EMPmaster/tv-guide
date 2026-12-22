@@ -133,21 +133,21 @@
     <episode-num system="original-air-date">2026-12-22</episode-num>
     <icon src="https://img.mako.co.il/epg/22872136_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20261222210000 +0000" stop="20261222211500 +0000" channel="Keshet 12">
+  <programme start="20261222210000 +0000" stop="20261222211400 +0000" channel="Keshet 12">
     <title lang="he">גיא פינס</title>
     <desc lang="he">גיא פינס עם מיטב הכתבות הכי חמות בחדשות הבידור - הסיפורים האחרונים, הכוכבים הנוצצים והשערוריות המרתקות ביותר בארץ ובעולם</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-22</episode-num>
     <icon src="https://img.mako.co.il/epg/22872137_f1c415471632cd3f.jpg" />
   </programme>
-  <programme start="20261222211500 +0000" stop="20261222211800 +0000" channel="Keshet 12">
+  <programme start="20261222211400 +0000" stop="20261222211700 +0000" channel="Keshet 12">
     <title lang="he">הגרלת הלוטו</title>
     <desc lang="he">תוצאות הגרלת הלוטו בשידור חי</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-22</episode-num>
     <icon src="https://img.mako.co.il/epg/22872161_3365e1156bfe12dc.jpg" />
   </programme>
-  <programme start="20261222211800 +0000" stop="20261222213000 +0000" channel="Keshet 12">
+  <programme start="20261222211700 +0000" stop="20261222213000 +0000" channel="Keshet 12">
     <title lang="he">גיא פינס</title>
     <desc lang="he">גיא פינס עם מיטב הכתבות הכי חמות בחדשות הבידור - הסיפורים האחרונים, הכוכבים הנוצצים והשערוריות המרתקות ביותר בארץ ובעולם</desc>
     <category lang="en">Series</category>
@@ -176,12 +176,21 @@
     <episode-num system="original-air-date">2026-12-23</episode-num>
     <icon src="https://img.mako.co.il/epg/22872134_84aaf6aaa2430303.jpg" />
   </programme>
-  <programme start="20261223003000 +0000" stop="20261223011000 +0000" channel="Keshet 12">
+  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="Keshet 12">
     <title lang="he">קליפ טיים</title>
     <desc lang="he">מיטב להיטי המוסיקה הישראלית מכל הזמנים</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-23</episode-num>
     <icon src="https://img.mako.co.il/epg/22872169_25fae803b9342384.jpg" />
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223011000 +0000" channel="Keshet 12">
+    <title lang="he">מבחני הדרכים של אוטו</title>
+    <sub-title lang="he">וויה קוראג&apos;</sub-title>
+    <desc lang="he">וויה מוסיפה להיצע הדגמים רכב פנאי משפחתי חשמלי, נאה, מתוחכם וגם חזק בשם קוראג&apos;. כיצד הוא מבדל את עצמו מכל היריבים בקטגוריה שהולכת ונעשית צפופה מתמיד?</desc>
+    <category lang="en">Series</category>
+    <episode-num system="original-air-date">2026-12-23</episode-num>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23054823_61b72aac04118eba.jpg" />
   </programme>
   <programme start="20261223011000 +0000" stop="20261223022000 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
@@ -321,14 +330,14 @@
     <episode-num system="original-air-date">2026-12-23</episode-num>
     <icon src="https://img.mako.co.il/epg/22872190_dfa27e00a1a7ddba.jpg" />
   </programme>
-  <programme start="20261223170000 +0000" stop="20261223175500 +0000" channel="Keshet 12">
+  <programme start="20261223170000 +0000" stop="20261223175000 +0000" channel="Keshet 12">
     <title lang="he">שבע עם קרן מרציאנו</title>
     <desc lang="he">קרן מרציאנו עם כל ההתפתחויות הכי חשובות של היום. בהשתתפות פאנל הפרשנים, בן כספית ועמית סגל</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2026-12-23</episode-num>
     <icon src="https://img.mako.co.il/epg/22872177_d6419c333f101bab.jpg" />
   </programme>
-  <programme start="20261223175500 +0000" stop="20261223193000 +0000" channel="Keshet 12">
+  <programme start="20261223175000 +0000" stop="20261223193000 +0000" channel="Keshet 12">
     <title lang="he">חדשות הערב</title>
     <sub-title lang="he">המהדורה המרכזית</sub-title>
     <desc lang="he">בהגשת דני קושמרו. בכל ערב הכתבים והפרשנים של החדשות 12 מעדכנים על האירועים הבולטים שהיו, וחושפים את מה שאחרים מנסים להסתיר</desc>
@@ -424,7 +433,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22984341_f1c415471632cd3f.jpg" />
   </programme>
-  <programme start="20261224032500 +0000" stop="20261224040000 +0000" channel="Keshet 12">
+  <programme start="20261224032500 +0000" stop="20261224035700 +0000" channel="Keshet 12">
     <title lang="he">רפי רשף</title>
     <sub-title lang="he">אינטימי - דפנה דקל</sub-title>
     <desc lang="he">רפי רשף בשיחה עם דפנה דקל. על שלוש השנים הקשות שאחרי הפרישה מעולם הילדים, הסטירה שהחטיפה לשחקן לעיני הקהל כשהטריד אותה מינית על הבמה ומה היא חושפת לראשונה על הילדות המורכבת באשדוד?</desc>
