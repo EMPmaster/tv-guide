@@ -2,7 +2,7 @@ name: Update EPG
 
 on:
   schedule:
-    - cron: '15 */6 * * *' # Every 6 hours
+    - cron: '37 */6 * * *' # Every 6 hours (off top-of-hour queue spikes)
   workflow_dispatch:
 
 permissions:
@@ -33,7 +33,7 @@ jobs:
       - name: Validate Merged XMLTV
         run: |
           python3 - <<'PY'
-          import xml.etree.ElementTree as ET
+          import datetime, xml.etree.ElementTree as ET
           root = ET.parse('merged_guide.xml').getroot()
           tags = [c.tag for c in root]
           ch_idx = [i for i, t in enumerate(tags) if t == 'channel']
@@ -41,7 +41,18 @@ jobs:
           assert len(ch_idx) == 3, f"expected 3 channels, got {len(ch_idx)}"
           assert len(pr_idx) > 0, "no programmes in merged_guide.xml"
           assert min(pr_idx) > max(ch_idx), "DTD order violated: channel after programme"
+          now = datetime.datetime.now(datetime.timezone.utc).timestamp()
+          def pts(s):
+              return datetime.datetime.strptime(s[:14], '%Y%m%d%H%M%S').replace(tzinfo=datetime.timezone.utc).timestamp()
+          by_ch = {}
+          for p in root.findall('programme'):
+              by_ch.setdefault(p.attrib['channel'], []).append(p)
           print(f"Validated merged_guide.xml: {len(ch_idx)} channels, {len(pr_idx)} programmes")
+          for ch, ps in by_ch.items():
+              fr = sum(1 for p in ps if 'filerobot.com' in (p.find('icon').attrib.get('src', '') if p.find('icon') is not None else ''))
+              slots = sorted((pts(p.attrib['start']), pts(p.attrib['stop'])) for p in ps)
+              gaps = sum(1 for a, b in zip(slots, slots[1:]) if b[0] - a[1] > 60 and b[0] >= now - 3600 and a[1] <= now + 86400)
+              print(f"  {ch}: progs={len(ps)}, filerobot={fr}, gaps_24h={gaps}")
           PY
 
       - name: Commit and Push

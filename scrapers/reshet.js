@@ -4,6 +4,7 @@ const path = require('path');
 const {
   CHANNELS,
   fetchYesSchedule,
+  fetchFreetvSchedule,
   fetchEpgshareChannel,
   mergeWithNowBridge,
   buildProgrammes,
@@ -44,10 +45,22 @@ async function buildGuide() {
   const cov = inspectCoverage(yesItems);
   if (cov.count === 0) {
     try {
-      rawItems = await fetchEpgshareChannel(ch.epgshareId);
-      source = 'epgshare01';
-    } catch (fbErr) {
-      console.warn(`[Reshet 13] Fallback error (${fbErr.message})`);
+      const ftItems = await fetchFreetvSchedule(ch.freetvId, 7);
+      const ftCov = inspectCoverage(ftItems);
+      if (ftCov.count > 0 && ftCov.hoursAhead >= 12) {
+        rawItems = ftItems;
+        source = 'freetv';
+      }
+    } catch (ftErr) {
+      console.warn(`[Reshet 13] Secondary source error (${ftErr.message})`);
+    }
+    if (inspectCoverage(rawItems).count === 0) {
+      try {
+        rawItems = await fetchEpgshareChannel(ch.epgshareId);
+        source = 'epgshare01';
+      } catch (fbErr) {
+        console.warn(`[Reshet 13] Fallback error (${fbErr.message})`);
+      }
     }
   } else if (!cov.hasNow || cov.hoursAhead < 12) {
     try {
