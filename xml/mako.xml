@@ -221,7 +221,8 @@
   </programme>
   <programme start="20261227193000 +0000" stop="20261227211000 +0000" channel="Keshet 12">
     <title lang="he">הכוכב הבא לאירוויזיון</title>
-    <desc lang="he">הכוכב הבא לאירוויזיון בעונה עם מהפכה בתחרות ומהפכה בשולחן השופטים. מי ייצג אותנו באירוויזיון 2027?</desc>
+    <sub-title lang="he">דו-קרב צמוד</sub-title>
+    <desc lang="he">בעוד חודש נדע את מי נשלח לאירוויזיון – ועכשיו זה הזמן להיות או לחדול! דו-קרב לאירוויזיון מתחיל. ים רפאלי מול משי קלינשטיין, הכרקוקליות מול יעל אלבו. מי ימשיך ומי יודח?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-27</episode-num>
     <video>
@@ -271,9 +272,9 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22872349_28c9c57ac2cc5327.jpg" />
   </programme>
-  <programme start="20261227230000 +0000" stop="20261227235000 +0000" channel="Keshet 12">
+  <programme start="20261227230000 +0000" stop="20261227233500 +0000" channel="Keshet 12">
     <title lang="he">הפודקאסט של יונית לוי</title>
-    <desc lang="he">וידאוקאסט מבית N12 עם יונית לוי מחדשות 12 וג׳ונתן פרידלנד מהגארדיאן הבריטי, העוסק באקטואליה, פוליטיקה, תרבות, וכל נושא אחר שעולה על סדר היום הישראלי והעולמי</desc>
+    <desc lang="he">השיחה השבועית בפודקאסט, והפעם יונית וג׳ונתן מדברים על חג המולד מזווית יהודית - השירים, המנהגים והסרטים</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2026-12-28</episode-num>
     <video>
@@ -284,7 +285,7 @@
     </video>
     <icon src="https://img.mako.co.il/epg/23043170_bc0bdf1f45f4e9c3.jpg" />
   </programme>
-  <programme start="20261227235000 +0000" stop="20261228011000 +0000" channel="Keshet 12">
+  <programme start="20261227233500 +0000" stop="20261228005000 +0000" channel="Keshet 12">
     <title lang="he">הכוכב הבא לאירוויזיון</title>
     <sub-title lang="he">מבחן הכיסא החם</sub-title>
     <desc lang="he">הקרב על האירוויזיון מתחיל! יעל אלבו, משי קלינשטיין ואיתי קר במבחן הכיסא החם. מי יישב אחרון על הכיסא ויודח מהכוכב הבא בהכרעה גורלית?</desc>
@@ -299,7 +300,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872397_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20261228011000 +0000" stop="20261228021000 +0000" channel="Keshet 12">
+  <programme start="20261228005000 +0000" stop="20261228015500 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">מי יודח בגלל הקמח?</sub-title>
     <desc lang="he">שבועיים לפני הגמר וחומר הגלם הכי פשוט יכול לשלוח אותם הביתה! קונצרט של קמח הופך למנות מדהימות ולקרב הכי צמוד. מי ינצח? וגם, הלם בהדחה: רגע כזה מעולם לא קרה במאסטר שף. מי ילך הביתה?</desc>
@@ -314,7 +315,22 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872410_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20261228021000 +0000" stop="20261228023500 +0000" channel="Keshet 12">
+  <programme start="20261228015500 +0000" stop="20261228023000 +0000" channel="Keshet 12">
+    <title lang="he">המרכיב העיקרי</title>
+    <sub-title lang="he">במטבח של אבי ביטון</sub-title>
+    <desc lang="he">המרכיב העיקרי, השף אבי ביטון מבשל עם חומר גלם אחד שאנחנו הישראלים אוהבים ומכין ממנו את המנות הכי טעימות. והפעם: עשבי תיבול. כרעי עוף בעראק, גורמה סבזי, עיג&apos;ה</desc>
+    <category lang="en">Series</category>
+    <episode-num system="original-air-date">2026-12-28</episode-num>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <icon src="https://img.mako.co.il/epg/23030100_fc1e098486e1b2fd.jpg" />
+  </programme>
+  <programme start="20261228023000 +0000" stop="20261228025000 +0000" channel="Keshet 12">
     <title lang="he">המרכיב העיקרי</title>
     <sub-title lang="he">במטבח של אבי ביטון</sub-title>
     <desc lang="he">המרכיב העיקרי, השף אבי ביטון מבשל עם חומר גלם אחד שאנחנו הישראלים אוהבים ומכין ממנו את המנות הכי טעימות. והפעם: טלה. קדירת טלה, צלעות טלה, שוק טלה</desc>
@@ -327,9 +343,9 @@
       <quality>HDTV</quality>
     </video>
     <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23030100_fc1e098486e1b2fd.jpg" />
+    <icon src="https://img.mako.co.il/epg/23066239_fc1e098486e1b2fd.jpg" />
   </programme>
-  <programme start="20261228023500 +0000" stop="20261228030000 +0000" channel="Keshet 12">
+  <programme start="20261228025000 +0000" stop="20261228031500 +0000" channel="Keshet 12">
     <title lang="he">גיא פינס</title>
     <desc lang="he">גיא פינס עם מיטב הכתבות הכי חמות בחדשות הבידור - הסיפורים האחרונים, הכוכבים הנוצצים והשערוריות המרתקות ביותר בארץ ובעולם</desc>
     <category lang="en">Series</category>
@@ -343,7 +359,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872407_f1c415471632cd3f.jpg" />
   </programme>
-  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="Keshet 12">
+  <programme start="20261228031500 +0000" stop="20261228040000 +0000" channel="Keshet 12">
     <title lang="he">אברי ושרקי</title>
     <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
     <category lang="en">News</category>
