@@ -4,10 +4,10 @@
     <display-name lang="en">Keshet 12</display-name>
     <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/a3ff442c67a84f8c904cd4636eecbdd8/version/4" />
   </channel>
-  <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="Keshet 12">
-    <title lang="he">פרספקטיבה</title>
-    <desc lang="he">מגזין שבועי בהנחיית אליאס עבוד. תוכנית אירוח וראיונות טלוויזיונית בשפה הערבית. אורחים מרקעים מגוונים, ובעלי תחומי עניין רחבים דנים בנושאים אישיים וציבוריים</desc>
-    <category lang="en">Series</category>
+  <programme start="20270102040000 +0000" stop="20270102070000 +0000" channel="Keshet 12">
+    <title lang="he">משדר חדשות מיוחד</title>
+    <desc lang="he">בהגשת עדי זריפי. משדר חדשות מיוחד עם כל העדכונים והדיווחים.</desc>
+    <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-02</episode-num>
     <video>
       <present>yes</present>
@@ -15,12 +15,12 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <icon src="https://img.mako.co.il/epg/22962170_ec5e7eeebe000ed7.jpg" />
+    <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="Keshet 12">
-    <title lang="he">בא לי לדעת</title>
-    <desc lang="he">מגזין טלוויזיוני שבועי חדש לילדים: מדע וטכנולוגיה, תגליות חדשות, תרבות, ספורט, בעלי חיים ועוד</desc>
-    <category lang="en">Sports</category>
+  <programme start="20270102070000 +0000" stop="20270102100000 +0000" channel="Keshet 12">
+    <title lang="he">משדר חדשות מיוחד</title>
+    <desc lang="he">בהגשת עמליה דואק. משדר חדשות מיוחד עם כל העדכונים והדיווחים</desc>
+    <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-02</episode-num>
     <video>
       <present>yes</present>
@@ -28,12 +28,12 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <icon src="https://img.mako.co.il/epg/22962171_322c77e08cba2d6b.jpg" />
+    <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
   </programme>
-  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="Keshet 12">
-    <title lang="he">הבתים היפים בישראל</title>
-    <desc lang="he">המעצב דניאל חסון פוגש את האדריכלית ורד בלטמן כהן בבית בו האדריכלות מנצלת את הטופוגרפיה באופן מושלם, ואת צמד האדריכלים תמר ועדי סמט בבית שהוא חגיגה של קיימות ומשפחתיות</desc>
-    <category lang="en">Series</category>
+  <programme start="20270102100000 +0000" stop="20270102130000 +0000" channel="Keshet 12">
+    <title lang="he">משדר חדשות מיוחד</title>
+    <desc lang="he">בהגשת עודד בן עמי. משדר חדשות מיוחד עם כל העדכונים והדיווחים</desc>
+    <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-02</episode-num>
     <video>
       <present>yes</present>
@@ -41,98 +41,11 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23066159_593900d083765d68.jpg" />
+    <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102075000 +0000" channel="Keshet 12">
-    <title lang="he">גלית ואילנית</title>
-    <desc lang="he">גלית ואילנית מקבלות את 2027: אחרי שגילחה את הראש על הבמה - האם קמילה תייצג אותנו באירוויזיון? ח&quot;כ טל אוחנה על ההפגנות מול ביתה, וגם: החיבור שנוצר בין אבי אבורומי לבין יעקב זדה דניאל</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962172_a1ec230328e0c9ed.jpg" />
-  </programme>
-  <programme start="20270102075000 +0000" stop="20270102094500 +0000" channel="Keshet 12">
-    <title lang="he">אופירה אוחנה סרי</title>
-    <desc lang="he">אופירה, אוחנה, סרי עם הסיפורים המעניינים. דריכות שיא לקראת תקיפה אפשרית באיראן - חבר הקבינט ושר המשפטים עודד פורר באולפן. ואחרי האיומים על חייו והתקיפה, יונתן שלו מגיע לריאיון ראשון</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962182_9eb5d6d8e26e2ece.jpg" />
-  </programme>
-  <programme start="20270102094500 +0000" stop="20270102102000 +0000" channel="Keshet 12">
-    <title lang="he">רפי רשף</title>
-    <sub-title lang="he">אינטימי - רונית יודקביץ&apos;</sub-title>
-    <desc lang="he">רפי רשף בשיחה עם רונית יודקביץ&apos;. על איך טעות בכתובת של אודישן לשמפו סידרה לה תפקיד ראשי בסרט, המעבר לברזיל בעקבות האהבה והקושי להשתלב בארץ זרה, ואיך מתמודדים עם מחלת הוויטיליגו שפרצה אצלה</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22872405_705d7ea8f2fc6cc0.jpg" />
-  </programme>
-  <programme start="20270102102000 +0000" stop="20270102113000 +0000" channel="Keshet 12">
-    <title lang="he">בייבי בום 2024</title>
-    <sub-title lang="he">הלידה הדרמטית</sub-title>
-    <desc lang="he">פרופ&apos; יוגב הכיר את ליהי ברגע הכי קשה בחייו, ואת הלידה הדרמטית שהיא עברה הוא לעולם לא ישכח</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962183_d794a657dba9366b.jpg" />
-  </programme>
-  <programme start="20270102113000 +0000" stop="20270102130000 +0000" channel="Keshet 12">
-    <title lang="he">הכוכב הבא לאירוויזיון</title>
-    <sub-title lang="he">הפתעה מהאגדות</sub-title>
-    <desc lang="he">חודש לבחירת הנציג לאירוויזיון! והערב למתמודדים מחכה הפתעה - האמנים הכי גדולים בישראל מגיעים להפתיע אותם. מי יעמוד בהפתעה ואת מי ההפתעה תשלח הביתה?</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22872397_c1b791bbbf057171.jpg" />
-  </programme>
-  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="Keshet 12">
-    <title lang="he">סדר עולמי</title>
-    <desc lang="he">ערד ניר עם מגזין חדשות החוץ השבועי. התכנית שעושה סדר בענייני העולם מזווית מקומית ומסתכלת על ישראל מזווית עולמית</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962174_6780621af0340458.jpg" />
-  </programme>
-  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="Keshet 12">
+  <programme start="20270102130000 +0000" stop="20270102160000 +0000" channel="Keshet 12">
     <title lang="he">שבת בחמש</title>
-    <desc lang="he">גדעון אוקו עם כל הכותרות הריאיונות וסיפורי סוף השבוע</desc>
+    <desc lang="he">בהגשת גדעון אוקו. משדר חדשות מיוחד עם כל העדכונים והדיווחים</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2027-01-02</episode-num>
     <video>
@@ -156,7 +69,7 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962175_0b12d2653afd6622.jpg" />
   </programme>
-  <programme start="20270102175000 +0000" stop="20270102192000 +0000" channel="Keshet 12">
+  <programme start="20270102175000 +0000" stop="20270102210000 +0000" channel="Keshet 12">
     <title lang="he">חדשות סוף השבוע עם דנה ויס</title>
     <desc lang="he">חדשות סוף השבוע עם דנה ויס. רק בת 24 וסטודנטית בבינתחומי. תכירו את שי פישר - הח&quot;כית הכי צעירה בהיסטוריה. וגם: המיליארדר החרדי שאי אפשר לפספס. יקי רייסנר עונה על מה שכולם מתים לדעת</desc>
     <category lang="en">News</category>
@@ -169,23 +82,9 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962176_074b32eec21eefd5.jpg" />
   </programme>
-  <programme start="20270102192000 +0000" stop="20270102210000 +0000" channel="Keshet 12">
-    <title lang="he">הכוכב הבא לאירוויזיון</title>
-    <sub-title lang="he">דואט בהפתעה</sub-title>
-    <desc lang="he">דואט בהפתעה ממשיך - קמילה, יעל וים עומדים להיות מופתעים כשהם יגלו מי הזמרים שישירו איתם דואט, אבל ההפתעה הכי גדולה תהיה ההדחה</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22872397_c1b791bbbf057171.jpg" />
-  </programme>
-  <programme start="20270102210000 +0000" stop="20270102211200 +0000" channel="Keshet 12">
+  <programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="Keshet 12">
     <title lang="he">אברי ושרקי</title>
-    <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
+    <desc lang="he">אברי גלעד ויאיר שרקי במשדר מיוחד בעקבות מבצע &quot;ברית אמת&quot;. כל הפרטים והדיווחים עם חברי הפאנל וכתבי חדשות 12</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-02</episode-num>
     <video>
@@ -194,13 +93,13 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <icon src="https://img.mako.co.il/epg/22962187_3d7a435a0cc898c5.jpg" />
+    <icon src="https://img.mako.co.il/epg/22962179_3d7a435a0cc898c5.jpg" />
   </programme>
-  <programme start="20270102211200 +0000" stop="20270102211500 +0000" channel="Keshet 12">
-    <title lang="he">הגרלת הלוטו</title>
-    <desc lang="he">תוצאות הגרלת הלוטו בשידור חי</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
+  <programme start="20270102230000 +0000" stop="20270102233500 +0000" channel="Keshet 12">
+    <title lang="he">משדר חדשות מיוחד</title>
+    <desc lang="he">בהגשת אלמז מנגיסטו. משדר חדשות מיוחד עם כל העדכונים והדיווחים</desc>
+    <category lang="en">News</category>
+    <episode-num system="original-air-date">2027-01-03</episode-num>
     <video>
       <present>yes</present>
       <colour>yes</colour>
@@ -209,75 +108,7 @@
     </video>
     <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
   </programme>
-  <programme start="20270102211500 +0000" stop="20270102220000 +0000" channel="Keshet 12">
-    <title lang="he">אברי ושרקי</title>
-    <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-02</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962187_3d7a435a0cc898c5.jpg" />
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270102224000 +0000" channel="Keshet 12">
-    <title lang="he">הבתים היפים בישראל</title>
-    <desc lang="he">המעצב דניאל חסון פוגש את המעצבת לילך נקל בבית שהוא כולו ריזורט משפחתי, ואת המעצב אלדד מיטלמן בבית שלוקח את האקלקטיות עד הקצה</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22872401_593900d083765d68.jpg" />
-  </programme>
-  <programme start="20270102224000 +0000" stop="20270102232000 +0000" channel="Keshet 12">
-    <title lang="he">סודות הנדל&quot;ן</title>
-    <desc lang="he">מגזין שבועי בהנחיית עו&quot;ד דפנה שחר הפותח דלת לזירה הנדלנית בארץ ובחו״ל. והפעם: יניב כהן, סמנכ״ל בכיר מיסוי מקרקעין, על הטבות המס החדשות בהתחדשות עירונית</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962188_edd5f6a39d75de6f.jpg" />
-  </programme>
-  <programme start="20270102232000 +0000" stop="20270102233500 +0000" channel="Keshet 12">
-    <title lang="he">מבחני הדרכים של אוטו</title>
-    <sub-title lang="he">הונגצ&apos;י EHS5</sub-title>
-    <desc lang="he">הונגצ&apos;י EHS5 משחק על קלפי המחיר, האחריות, האבזור, הטווח והממדים, אבל המבחן האמיתי שלו הוא בנסיעה – שם הוא פחות משכנע. מה חשבנו עליו במבחן הדרכים?</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23067802_61b72aac04118eba.jpg" />
-  </programme>
-  <programme start="20270102233500 +0000" stop="20270103002000 +0000" channel="Keshet 12">
-    <title lang="he">כמעט שבת שלום</title>
-    <desc lang="he">אבי כאכון מארח זמרים ואורחים שיעשו לכם את השבת</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962185_a882508cf00757a6.jpg" />
-  </programme>
-  <programme start="20270103002000 +0000" stop="20270103015000 +0000" channel="Keshet 12">
+  <programme start="20270103010000 +0000" stop="20270103023000 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">אירוע הגמר</sub-title>
     <desc lang="he">גמר מאסטר שף שהופך לגמר מאסטר פיס! משימת גמר כזאת לא העזו לעשות באף מדינה חוץ מישראל. המשימה הכי קשה שהיתה, עם הקרב הכי מותח והכי צמוד. יובל ניצן או הדס, מי תהיה המאסטר שף הבאה של ישראל?</desc>
@@ -292,22 +123,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22872410_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20270103015000 +0000" stop="20270103022000 +0000" channel="Keshet 12">
-    <title lang="he">אושר כהן</title>
-    <sub-title lang="he">השירים</sub-title>
-    <desc lang="he">מיטב השירים של אושר כהן</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962193_baae68b3e2a5134e.jpg" />
-  </programme>
-  <programme start="20270103022000 +0000" stop="20270103025000 +0000" channel="Keshet 12">
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="Keshet 12">
     <title lang="he">תוצרת ישראל</title>
     <sub-title lang="he">במטבח של רן שמואלי</sub-title>
     <desc lang="he">והפעם: תכנית חגיגית לקראת פסח. רן שמואלי מארח במסעדה שלו את חיים כהן ויחד הם מכינים גפילטע פיש וכבד קצוץ</desc>
@@ -322,25 +138,10 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/23058538_d5d80c29221ca943.jpg" />
   </programme>
-  <programme start="20270103025000 +0000" stop="20270103030000 +0000" channel="Keshet 12">
-    <title lang="he">מבחני הדרכים של אוטו</title>
-    <sub-title lang="he">קיה ספורטאז&apos;</sub-title>
-    <desc lang="he">גרסת הפלאג אין חוזרת אחרי הפחתת מחיר משמעותית. היא משלבת את כל מה שאהבנו בדגם, עם אפשרות לחיסכון משמעותי בדלק – אבל רק בתנאי אחד. מהו? בדקנו במבחן</desc>
-    <category lang="en">Sports</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23067802_61b72aac04118eba.jpg" />
-  </programme>
-  <programme start="20270103030000 +0000" stop="20270103031500 +0000" channel="Keshet 12">
-    <title lang="he">מבחני הדרכים של אוטו</title>
-    <sub-title lang="he">רכבי פנאי</sub-title>
-    <desc lang="he">רכבי פנאי והנעה היברידית הם שני הלהיטים הגדולים של שוק הרכב בשנים האחרונות. רנו סימביוז, יונדאי קונה וטויוטה קורולה קרוס מתחרים על תואר הטוב ביותר בישראל ומול הסיניים</desc>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="Keshet 12">
+    <title lang="he">הכוכב הבא לאירוויזיון</title>
+    <sub-title lang="he">חיבורים מהכוכבים</sub-title>
+    <desc lang="he">קרבות הדואטים ממשיכים! כששני כוכבים מתחברים משהו גדול קורה - רועי מכלוף ומשי קלינשטיין, מאי ספדיה והכרקוקליות. וגם: מה קרה בדואט הלוחמים שפירק את האולפן? ותתכוננו להפתעה של אושר כהן</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2027-01-03</episode-num>
     <video>
@@ -350,36 +151,9 @@
       <quality>HDTV</quality>
     </video>
     <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23078658_61b72aac04118eba.jpg" />
+    <icon src="https://img.mako.co.il/epg/23082696_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20270103031500 +0000" stop="20270103040000 +0000" channel="Keshet 12">
-    <title lang="he">אברי ושרקי</title>
-    <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962187_3d7a435a0cc898c5.jpg" />
-  </programme>
-  <programme start="20270103040000 +0000" stop="20270103041000 +0000" channel="Keshet 12">
-    <title lang="he">מבזק חדשות</title>
-    <desc lang="he">עדכוני חדשות ודיווחי אקטואליה שוטפים בזמן אמת מהארץ ומהעולם, כל מה שעומד על סדר היום הציבורי בתחומי ביטחון, פוליטיקה, כלכלה ועוד</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962256_41c5df028959d8bd.jpg" />
-  </programme>
-  <programme start="20270103041000 +0000" stop="20270103050000 +0000" channel="Keshet 12">
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="Keshet 12">
     <title lang="he">כותרות הבוקר</title>
     <desc lang="he">כותרות הבוקר עם ניב רסקין - האנשים, הפרשנויות והכותרות שיעשו את היום, דיווחים מהשטח, ראיונות בלעדיים ואורחים באולפן</desc>
     <category lang="en">News</category>
@@ -392,20 +166,7 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962270_65749b76847061b9.jpg" />
   </programme>
-  <programme start="20270103050000 +0000" stop="20270103050800 +0000" channel="Keshet 12">
-    <title lang="he">מבזק חדשות</title>
-    <desc lang="he">עדכוני חדשות ודיווחי אקטואליה שוטפים בזמן אמת מהארץ ומהעולם, כל מה שעומד על סדר היום הציבורי בתחומי ביטחון, פוליטיקה, כלכלה ועוד</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962257_5aaa52dbe7249df7.jpg" />
-  </programme>
-  <programme start="20270103050800 +0000" stop="20270103073000 +0000" channel="Keshet 12">
+  <programme start="20270103050000 +0000" stop="20270103073000 +0000" channel="Keshet 12">
     <title lang="he">חדשות הבוקר עם ניב רסקין</title>
     <desc lang="he">מהדורת החדשות המרכזית של הבוקר עם ניב רסקין - האנשים, הפרשנויות והכותרות שיעשו את היום, דיווחים מהשטח, ראיונות בלעדיים ואורחים באולפן</desc>
     <category lang="en">News</category>
@@ -418,20 +179,7 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962258_4d49ec2674e9bed7.jpg" />
   </programme>
-  <programme start="20270103073000 +0000" stop="20270103073500 +0000" channel="Keshet 12">
-    <title lang="he">מבזק חדשות</title>
-    <desc lang="he">עדכוני חדשות ודיווחי אקטואליה שוטפים בזמן אמת מהארץ ומהעולם, כל מה שעומד על סדר היום הציבורי בתחומי ביטחון, פוליטיקה, כלכלה ועוד</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962262_ce5991fef4fb8151.jpg" />
-  </programme>
-  <programme start="20270103073500 +0000" stop="20270103090000 +0000" channel="Keshet 12">
+  <programme start="20270103073000 +0000" stop="20270103100000 +0000" channel="Keshet 12">
     <title lang="he">חדשות הבוקר עם נסלי ויואב</title>
     <desc lang="he">נסלי ברדה ויואב לימור עם הסיפורים, הדיווחים והעדכונים על כל מה שחשוב לדעת</desc>
     <category lang="en">News</category>
@@ -444,51 +192,9 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962269_da73b297c7fdfd23.jpg" />
   </programme>
-  <programme start="20270103090000 +0000" stop="20270103094000 +0000" channel="Keshet 12">
-    <title lang="he">הקומה ה-12 עם ליאון רוזנברג</title>
-    <desc lang="he">‏כל מה שרציתם לדעת על רכישת דירה ולא העזתם לשאול. וגם: האם הבנייה מעל מסילות הרכבת היא הפתרון למחירי הדירות והקרקעות? וסגנון העיצוב מחו&quot;ל שכבש את הבתים בישראל</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962217_ae88313bebf6eb79.jpg" />
-  </programme>
-  <programme start="20270103094000 +0000" stop="20270103110000 +0000" channel="Keshet 12">
-    <title lang="he">הכוכב הבא לאירוויזיון</title>
-    <sub-title lang="he">האירוע החריג</sub-title>
-    <desc lang="he">כדי להישאר בתחרות, מתמודדת אחת עושה משהו חריג שלא נעשה מעולם בשום תחרות מוזיקה בעולם. כשתראו את זה גם אתם לא תאמינו. וגם: פרק הדחה. מי יודח?</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23072369_c1b791bbbf057171.jpg" />
-  </programme>
-  <programme start="20270103110000 +0000" stop="20270103130000 +0000" channel="Keshet 12">
-    <title lang="he">במעבר חד עם מאיה בצלאל עסיס</title>
-    <desc lang="he">מאיה וחברי הפאנל לוקחים מעבר חד מהחדשות עם שבעת הדברים הכי מעניינים וכיפיים שקרו ב-24 השעות האחרונות, ויספקו לכולנו אלטרנטיבה קלילה, מעודכנת ומשוחררת</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962263_c0223d955c12443a.jpg" />
-  </programme>
-  <programme start="20270103130000 +0000" stop="20270103145500 +0000" channel="Keshet 12">
-    <title lang="he">מהדורת היום עם עמליה דואק</title>
-    <desc lang="he">בהגשת עמליה דואק. הכותרות הראשיות, הפאנלים המובילים עם הפרשנים, הפוליטיקאים והמומחים כל יום בשלוש</desc>
+  <programme start="20270103100000 +0000" stop="20270103120000 +0000" channel="Keshet 12">
+    <title lang="he">משדר חדשות מיוחד</title>
+    <desc lang="he">בהגשת עדי זריפי ותמיר סטיינמן. משדר חדשות מיוחד עם כל העדכונים והדיווחים</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-03</episode-num>
     <video>
@@ -498,6 +204,19 @@
       <quality>HDTV</quality>
     </video>
     <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103145500 +0000" channel="Keshet 12">
+    <title lang="he">מהדורת היום עם עמליה דואק ועופר חדד</title>
+    <desc lang="he">עמליה דואק ועופר חדד עם הכותרות הראשיות, הפאנלים המובילים עם הפרשנים, הפוליטיקאים והמומחים כל יום בשלוש</desc>
+    <category lang="en">News</category>
+    <episode-num system="original-air-date">2027-01-03</episode-num>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <icon src="https://img.mako.co.il/epg/22962203_219e5a0ef798e305.jpg" />
   </programme>
   <programme start="20270103145500 +0000" stop="20270103155500 +0000" channel="Keshet 12">
     <title lang="he">חמש עם רפי רשף</title>
@@ -510,7 +229,7 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
+    <icon src="https://img.mako.co.il/epg/22962204_2740d082b30fab82.jpg" />
   </programme>
   <programme start="20270103155500 +0000" stop="20270103170000 +0000" channel="Keshet 12">
     <title lang="he">שש עם...</title>
@@ -526,8 +245,8 @@
     <icon src="https://img.mako.co.il/epg/22962266_dfa27e00a1a7ddba.jpg" />
   </programme>
   <programme start="20270103170000 +0000" stop="20270103175000 +0000" channel="Keshet 12">
-    <title lang="he">שבע עם גדעון אוקו</title>
-    <desc lang="he">גדעון אוקו עם כל ההתפתחויות הכי חשובות של היום. בהשתתפות פאנל הפרשנים, בן כספית ועמית סגל</desc>
+    <title lang="he">שבע עם קרן מרציאנו</title>
+    <desc lang="he">קרן מרציאנו עם כל ההתפתחויות הכי חשובות של היום. בהשתתפות פאנל הפרשנים, בן כספית ועמית סגל</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-03</episode-num>
     <video>
@@ -536,7 +255,7 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <icon src="https://img.mako.co.il/2019/10/03/epglogo12a.jpg" />
+    <icon src="https://img.mako.co.il/epg/22962206_e37f51abdda53d1d.jpg" />
   </programme>
   <programme start="20270103175000 +0000" stop="20270103193000 +0000" channel="Keshet 12">
     <title lang="he">חדשות הערב</title>
@@ -552,10 +271,10 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962268_992a16c422416061.jpg" />
   </programme>
-  <programme start="20270103193000 +0000" stop="20270103205000 +0000" channel="Keshet 12">
-    <title lang="he">הכרישים</title>
-    <sub-title lang="he">המוצר הממכר</sub-title>
-    <desc lang="he">איך המוצר הזה בכלל חוקי?! גם אתם תהיו בהלם מהמוצר הממכר ששיגע את הכרישים וגרם להם לרצות עוד ועוד. וגם: המיזם שמאפשר שיחה עם המתים. האם זה יגמר בהשקעה?</desc>
+  <programme start="20270103193000 +0000" stop="20270103212000 +0000" channel="Keshet 12">
+    <title lang="he">הכוכב הבא לאירוויזיון</title>
+    <sub-title lang="he">דואט בהפתעה</sub-title>
+    <desc lang="he">דואט בהפתעה ממשיך - קמילה, יעל וים עומדים להיות מופתעים כשהם יגלו מי הזמרים שישירו איתם דואט, אבל ההפתעה הכי גדולה תהיה ההדחה</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2027-01-03</episode-num>
     <video>
@@ -564,24 +283,11 @@
       <aspect>16:9</aspect>
       <quality>HDTV</quality>
     </video>
-    <icon src="https://img.mako.co.il/epg/22962216_284ec7e24f4141c9.jpg" />
+    <icon src="https://img.mako.co.il/epg/23072369_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20270103205000 +0000" stop="20270103212000 +0000" channel="Keshet 12">
-    <title lang="he">גיא פינס</title>
-    <desc lang="he">גיא פינס עם מיטב הכתבות הכי חמות בחדשות הבידור - הסיפורים האחרונים, הכוכבים הנוצצים והשערוריות המרתקות ביותר בארץ ובעולם</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-03</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/23072371_ddaed6367602e820.jpg" />
-  </programme>
-  <programme start="20270103212000 +0000" stop="20270103222000 +0000" channel="Keshet 12">
+  <programme start="20270103212000 +0000" stop="20270103230000 +0000" channel="Keshet 12">
     <title lang="he">אברי ושרקי</title>
-    <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
+    <desc lang="he">אברי גלעד ויאיר שרקי במשדר מיוחד בעקבות מבצע &quot;ברית אמת&quot;. כל הפרטים והדיווחים עם חברי הפאנל וכתבי חדשות 12</desc>
     <category lang="en">News</category>
     <episode-num system="original-air-date">2027-01-03</episode-num>
     <video>
@@ -592,33 +298,7 @@
     </video>
     <icon src="https://img.mako.co.il/epg/22962252_3d7a435a0cc898c5.jpg" />
   </programme>
-  <programme start="20270103222000 +0000" stop="20270103225000 +0000" channel="Keshet 12">
-    <title lang="he">אברי ושרקי + אחד</title>
-    <desc lang="he">״אברי ושרקי + אחד״ מביאה מדי לילה ריאיון אחד מעמיק ומרחיב דעת עם האנשים שלא תשמעו במהלך היום</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-04</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/22962271_f2fc9afa8b2c26c6.jpg" />
-  </programme>
-  <programme start="20270103225000 +0000" stop="20270103234500 +0000" channel="Keshet 12">
-    <title lang="he">הפודקאסט של יונית לוי</title>
-    <desc lang="he">וידאוקאסט מבית N12 עם יונית לוי מחדשות 12 וג׳ונתן פרידלנד מהגארדיאן הבריטי, העוסק באקטואליה, פוליטיקה, תרבות, וכל נושא אחר שעולה על סדר היום הישראלי והעולמי</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-04</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/23043155_b19aaf36cb0f971d.jpg" />
-  </programme>
-  <programme start="20270103234500 +0000" stop="20270103235500 +0000" channel="Keshet 12">
+  <programme start="20270103230000 +0000" stop="20270103232000 +0000" channel="Keshet 12">
     <title lang="he">מבחני הדרכים של אוטו</title>
     <sub-title lang="he">סוזוקי e ויטארה</sub-title>
     <desc lang="he">סוזוקי נכנסת באיחור לחגיגה החשמלית עם דגם קטן, בעל טווח צנוע ותג מחיר שעל פניו נראה מאוד לא תחרותי. איפה בכל זאת החוזקות שלו ולמי הוא בכל זאת יכול להתאים?</desc>
@@ -633,7 +313,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/23070277_61b72aac04118eba.jpg" />
   </programme>
-  <programme start="20270103235500 +0000" stop="20270104010000 +0000" channel="Keshet 12">
+  <programme start="20270103232000 +0000" stop="20270104002000 +0000" channel="Keshet 12">
     <title lang="he">הכוכב הבא לאירוויזיון</title>
     <sub-title lang="he">ערב בלתי מתוכנן</sub-title>
     <desc lang="he">ערב כזה אי אפשר לתכנן! נועם בתן מתאהב לנו מול העיניים, הביצוע שהקפיץ לשופטים את הפיוז והאם לראשונה אי פעם נשלח מתמודד חרדי לאירוויזיון?</desc>
@@ -648,7 +328,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/23072369_c1b791bbbf057171.jpg" />
   </programme>
-  <programme start="20270104010000 +0000" stop="20270104020000 +0000" channel="Keshet 12">
+  <programme start="20270104002000 +0000" stop="20270104014000 +0000" channel="Keshet 12">
     <title lang="he">מאסטר שף</title>
     <sub-title lang="he">עונה חדשה, פרק הבכורה</sub-title>
     <desc lang="he">תחרות הבישול מספר 1 בארץ ובעולם חוזרת בעונה חדשה עם מבחן כניסה משוגע: להמציא מנה חדשה משני חומרים שלא מתחברים. לא תאמינו אילו מנות יצאו בזכות המבחן</desc>
@@ -663,7 +343,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/22962243_f233ac8ce56f88ab.jpg" />
   </programme>
-  <programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="Keshet 12">
+  <programme start="20270104014000 +0000" stop="20270104020000 +0000" channel="Keshet 12">
     <title lang="he">תוצרת ישראל</title>
     <sub-title lang="he">במטבח של רן שמואלי</sub-title>
     <desc lang="he">השף רן שמואלי מצדיע לתוצרת הארץ - בכל פרק יזמין לארוחה במטבח המסעדה שלו חקלאי או יצרן של חומר גלם מקומי. והפעם: תותים אדומים ומתוקים, הגדלים תלויים מעל האדמה</desc>
@@ -678,7 +358,7 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/23030111_d5d80c29221ca943.jpg" />
   </programme>
-  <programme start="20270104023000 +0000" stop="20270104024500 +0000" channel="Keshet 12">
+  <programme start="20270104020000 +0000" stop="20270104021500 +0000" channel="Keshet 12">
     <title lang="he">מבחני הדרכים של אוטו</title>
     <sub-title lang="he">אקספנג 9X</sub-title>
     <desc lang="he">מיניוואנים הם לא דבר חדש, גם מיניוואנים חשמליים או כלי רכב חשמליים בעלי 7 מושבים כבר פגשנו. אבל אקספנג 9X לוקח את כל מה שהכרנו בנוגע לפאר, אבזור וטכנולוגיה למקומות חדשים</desc>
@@ -693,10 +373,10 @@
     <previously-shown />
     <icon src="https://img.mako.co.il/epg/23070277_61b72aac04118eba.jpg" />
   </programme>
-  <programme start="20270104024500 +0000" stop="20270104025000 +0000" channel="Keshet 12">
-    <title lang="he">מבחני הדרכים של אוטו</title>
-    <sub-title lang="he">הונדה ADV350</sub-title>
-    <desc lang="he">הונדה ADV350 היה מהכלים שיצרו את קטגוריית קטנועי האדוונצ&apos;ר. בדקנו אם גם אחרי ארבע שנים הוא עדיין קובע את הסטנדרט</desc>
+  <programme start="20270104021500 +0000" stop="20270104024000 +0000" channel="Keshet 12">
+    <title lang="he">סברי מרנן</title>
+    <sub-title lang="he">השכן הוולקני</sub-title>
+    <desc lang="he">לרוזנים יש שכן חדש, פרופסור לגנטיקה - האם יש רומן בין ריקי לשכן הוולקני, והאם חצילים בטעם כבד זה כמו דלועים בטעם שניצל?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2027-01-04</episode-num>
     <video>
@@ -706,11 +386,12 @@
       <quality>HDTV</quality>
     </video>
     <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23080292_61b72aac04118eba.jpg" />
+    <icon src="https://img.mako.co.il/epg/23083945_373ccd77683b9135.jpg" />
   </programme>
-  <programme start="20270104025000 +0000" stop="20270104031500 +0000" channel="Keshet 12">
-    <title lang="he">גיא פינס</title>
-    <desc lang="he">גיא פינס עם מיטב הכתבות הכי חמות בחדשות הבידור - הסיפורים האחרונים, הכוכבים הנוצצים והשערוריות המרתקות ביותר בארץ ובעולם</desc>
+  <programme start="20270104024000 +0000" stop="20270104040000 +0000" channel="Keshet 12">
+    <title lang="he">הכוכב הבא לאירוויזיון</title>
+    <sub-title lang="he">הפתעה מהאגדות</sub-title>
+    <desc lang="he">חודש לבחירת הנציג לאירוויזיון! והערב למתמודדים מחכה הפתעה - האמנים הכי גדולים בישראל מגיעים להפתיע אותם. מי יעמוד בהפתעה ואת מי ההפתעה תשלח הביתה?</desc>
     <category lang="en">Series</category>
     <episode-num system="original-air-date">2027-01-04</episode-num>
     <video>
@@ -720,21 +401,7 @@
       <quality>HDTV</quality>
     </video>
     <previously-shown />
-    <icon src="https://img.mako.co.il/epg/23072371_ddaed6367602e820.jpg" />
-  </programme>
-  <programme start="20270104031500 +0000" stop="20270104040000 +0000" channel="Keshet 12">
-    <title lang="he">אברי ושרקי</title>
-    <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים</desc>
-    <category lang="en">News</category>
-    <episode-num system="original-air-date">2027-01-04</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <previously-shown />
-    <icon src="https://img.mako.co.il/epg/22962252_3d7a435a0cc898c5.jpg" />
+    <icon src="https://img.mako.co.il/epg/23082696_c1b791bbbf057171.jpg" />
   </programme>
   <programme start="20270104040000 +0000" stop="20270104041000 +0000" channel="Keshet 12">
     <title lang="he">מבזק חדשות</title>
@@ -921,19 +588,6 @@
       <quality>HDTV</quality>
     </video>
     <icon src="https://img.mako.co.il/epg/22962268_992a16c422416061.jpg" />
-  </programme>
-  <programme start="20270104193000 +0000" stop="20270104210000 +0000" channel="Keshet 12">
-    <title lang="he">הכוכב הבא לאירוויזיון</title>
-    <desc lang="he">הכוכב הבא לאירוויזיון בעונה עם מהפכה בתחרות ומהפכה בשולחן השופטים. מי ייצג אותנו באירוויזיון 2027?</desc>
-    <category lang="en">Series</category>
-    <episode-num system="original-air-date">2027-01-04</episode-num>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <icon src="https://img.mako.co.il/epg/23072369_c1b791bbbf057171.jpg" />
   </programme>
   <programme start="20270104210000 +0000" stop="20270104213000 +0000" channel="Keshet 12">
     <title lang="he">גיא פינס</title>
